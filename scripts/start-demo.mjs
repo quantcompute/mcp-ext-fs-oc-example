@@ -47,7 +47,7 @@ function ensureVendoredOpencode() {
     run("bun", ["install", "--frozen-lockfile"], { cwd: vendorDir })
   }
   console.error("building vendored opencode for this platform")
-  run("bun", ["run", "build", "--single", "--skip-install", "--skip-web-ui"], { cwd: cliDir })
+  run(process.execPath, [path.join(root, "scripts", "build-opencode.mjs")], { cwd: root })
   if (!opencodeBinary()) throw new Error(`vendored opencode build did not produce a binary in ${distDir}`)
 }
 

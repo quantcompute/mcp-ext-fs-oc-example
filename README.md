@@ -25,7 +25,9 @@ pnpm run setup
 
 `setup` initializes submodules, installs vendored OpenCode dependencies, installs the pnpm workspace, builds the
 `mcp-ext-fs` packages, and builds the vendored OpenCode binary for the current platform only. It does not install the
-published OpenCode target packages.
+published OpenCode target packages. The vendored binary is stamped with OpenCode's official release version and
+`latest` channel from `vendor/opencode/package.json`, so Console detects it as a current release when using free
+models.
 
 ## Demos
 

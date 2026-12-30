@@ -17,7 +17,6 @@ COPY --chown=node:node . .
 
 USER node
 ENV HOME=/home/node
-ENV OPENCODE_CHANNEL=mcp-client-extensions
 
 RUN pnpm run setup
 
