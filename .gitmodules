@@ -1,0 +1,12 @@
+[submodule "vendor/opencode"]
+	path = vendor/opencode
+	url = https://github.com/quantcompute/opencode.git
+	branch = mcp-client-extensions
+[submodule "packages/mcp-ext-fs"]
+	path = packages/mcp-ext-fs
+	url = https://github.com/quantcompute/mcp-ext-fs.git
+	branch = main
+[submodule "packages/mcp-ext-fs-oc-plugin"]
+	path = packages/mcp-ext-fs-oc-plugin
+	url = https://github.com/quantcompute/mcp-ext-fs-oc-plugin.git
+	branch = main

@@ -1,0 +1,8 @@
+packages:
+  - packages/mcp-ext-fs
+  - packages/mcp-ext-fs/packages/*
+  - packages/mcp-ext-fs/reference/*
+
+catalog:
+  "@modelcontextprotocol/client": "2.6.0"
+  "@modelcontextprotocol/server": "2.6.0"

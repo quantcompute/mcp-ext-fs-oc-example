@@ -1,0 +1,30 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": ["../../packages/mcp-ext-fs-oc-plugin"],
+  "mcp": {
+    "servers": {
+      "localfs": {
+        "type": "local",
+        "command": [
+          "node",
+          "../../packages/mcp-ext-fs/reference/localfs/dist/cli.js",
+          "./workspace",
+          "--read-only",
+          "--no-sftp",
+          "--name",
+          "localfs"
+        ],
+        "protocol": "2026-07-28"
+      }
+    }
+  },
+  "permissions": [
+    { "action": "opencode_list_mcp_resources", "resource": "localfs:*", "effect": "allow" },
+    { "action": "opencode_read_mcp_resource", "resource": "localfs:*", "effect": "allow" },
+    { "action": "opencode_stat_mcp_resource", "resource": "localfs:*", "effect": "allow" },
+    { "action": "opencode_read_mcp_directory", "resource": "localfs:*", "effect": "allow" },
+    { "action": "opencode_create_mcp_resource", "resource": "localfs:*", "effect": "allow" },
+    { "action": "opencode_update_mcp_resource", "resource": "localfs:*", "effect": "allow" },
+    { "action": "opencode_delete_mcp_resource", "resource": "localfs:*", "effect": "allow" }
+  ]
+}

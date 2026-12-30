@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": ["../../packages/mcp-ext-fs-oc-plugin"],
+  "mcp": {
+    "servers": {
+      "memory": {
+        "type": "local",
+        "command": [
+          "node",
+          "../../packages/mcp-ext-fs/reference/memory/dist/cli.js",
+          "--name",
+          "memory"
+        ],
+        "protocol": "2026-07-28"
+      }
+    }
+  },
+  "permissions": [
+    { "action": "opencode_list_mcp_resources", "resource": "memory:*", "effect": "allow" },
+    { "action": "opencode_read_mcp_resource", "resource": "memory:*", "effect": "allow" },
+    { "action": "opencode_stat_mcp_resource", "resource": "memory:*", "effect": "allow" },
+    { "action": "opencode_read_mcp_directory", "resource": "memory:*", "effect": "allow" },
+    { "action": "opencode_create_mcp_resource", "resource": "memory:*", "effect": "allow" },
+    { "action": "opencode_update_mcp_resource", "resource": "memory:*", "effect": "allow" },
+    { "action": "opencode_delete_mcp_resource", "resource": "memory:*", "effect": "allow" }
+  ]
+}

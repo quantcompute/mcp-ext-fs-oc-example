@@ -1,0 +1,19 @@
+{
+  "name": "mcp-ext-fs-oc-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.26.2",
+  "scripts": {
+    "setup": "git submodule update --init --recursive && bun install --cwd vendor/opencode && pnpm install && pnpm run build:packages && pnpm run build:opencode",
+    "build:packages": "pnpm -r --filter \"./packages/mcp-ext-fs/packages/**\" --filter \"./packages/mcp-ext-fs/reference/**\" run build",
+    "build:opencode": "bun run --cwd vendor/opencode/packages/cli build --single --skip-install --skip-web-ui",
+    "start:localfs": "node scripts/start-demo.mjs localfs",
+    "start:memory": "node scripts/start-demo.mjs memory",
+    "start:sftp": "node scripts/start-demo.mjs sftp"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
