@@ -7,6 +7,7 @@
   "scripts": {
     "setup": "node scripts/setup.mjs",
     "build:packages": "pnpm -r --filter \"./packages/mcp-ext-fs/packages/**\" --filter \"./packages/mcp-ext-fs/reference/**\" run build",
+    "build:examples": "bun scripts/build-examples.mjs",
     "build:opencode": "node scripts/build-opencode.mjs",
     "start:localfs": "node scripts/start-demo.mjs localfs",
     "start:memory": "node scripts/start-demo.mjs memory",

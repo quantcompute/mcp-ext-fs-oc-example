@@ -14,6 +14,7 @@ const exampleDir = path.join(root, "examples", exampleName)
 const vendorDir = path.join(root, "vendor", "opencode")
 const cliDir = path.join(vendorDir, "packages", "cli")
 const distDir = path.join(cliDir, "dist")
+const bun = process.platform === "win32" ? "bun.exe" : "bun"
 
 function run(command, args, options = {}) {
   const result = spawnSync(command, args, { cwd: root, stdio: "inherit", ...options })
@@ -44,7 +45,7 @@ function ensureVendoredOpencode() {
   if (opencodeBinary()) return
   if (!existsSync(path.join(vendorDir, "node_modules"))) {
     console.error("installing vendored opencode dependencies")
-    run("bun", ["install", "--frozen-lockfile"], { cwd: vendorDir })
+    run(bun, ["install", "--frozen-lockfile"], { cwd: vendorDir })
   }
   console.error("building vendored opencode for this platform")
   run(process.execPath, [path.join(root, "scripts", "build-opencode.mjs")], { cwd: root })
@@ -69,14 +70,15 @@ function ensurePackages() {
   if (missing.length > 0) throw new Error(`mcp-ext-fs build did not produce: ${missing.join(", ")}`)
 }
 
-if (!existsSync(path.join(exampleDir, "opencode.jsonc"))) {
-  console.error(`start:demo must run from an example project directory (no opencode.jsonc in ${exampleDir})`)
+if (!existsSync(path.join(exampleDir, ".opencode", "opencode.jsonc"))) {
+  console.error(`start:demo must run from an example project directory (no .opencode/opencode.jsonc in ${exampleDir})`)
   process.exit(1)
 }
 
 ensureSubmodules()
 ensureVendoredOpencode()
 ensurePackages()
+run(bun, [path.join(root, "scripts", "build-examples.mjs")], { cwd: root })
 
 const binary = opencodeBinary()
 if (!binary) throw new Error("vendored opencode binary not found")

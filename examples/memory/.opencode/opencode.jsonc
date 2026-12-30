@@ -1,13 +1,13 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "plugins": ["../../packages/mcp-ext-fs-oc-plugin"],
+  "plugins": ["./plugin/opencode-ext-fs-plugin"],
   "mcp": {
     "servers": {
       "memory": {
         "type": "local",
         "command": [
           "node",
-          "../../packages/mcp-ext-fs/reference/memory/dist/cli.js",
+          ".opencode/mcp/memory.js",
           "--name",
           "memory"
         ],

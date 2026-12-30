@@ -25,4 +25,5 @@ if (!submoduleFiles.every((file) => existsSync(path.join(root, file)))) {
 run(bun, ["install", "--frozen-lockfile", "--cwd", path.join(root, "vendor", "opencode")])
 run(pnpm, ["install", "--frozen-lockfile"])
 run(pnpm, ["run", "build:packages"])
+run(pnpm, ["run", "build:examples"])
 run(pnpm, ["run", "build:opencode"])
