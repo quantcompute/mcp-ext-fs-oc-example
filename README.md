@@ -20,7 +20,7 @@ vendored OpenCode binary in that directory. The extension servers and plugin are
 ## Setup
 
 ```bash
-pnpm setup
+pnpm run setup
 ```
 
 `setup` initializes submodules, installs vendored OpenCode dependencies, installs the pnpm workspace, builds the
