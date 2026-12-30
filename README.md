@@ -19,6 +19,3 @@ Build the reference server and plugin, then open this directory in OpenCode:
 `opencode.jsonc` connects server `myfs` from
 `../mcp-ext-fs/reference/localfs/dist/cli.js` over `./workspace` and loads
 `@qcomp/opencode-ext-fs-plugin` from `../mcp-ext-fs-oc-plugin`.
-
-The `session-*.md` files are example OpenCode session transcripts exercising
-the `myfs` server, `localfs://` and `sftp://` resources.
