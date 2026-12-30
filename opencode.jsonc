@@ -1,6 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "plugins": ["../opencode-ext-fs-plugin"],
+  "plugins": ["../mcp-ext-fs-oc-plugin"],
   "mcp": {
     "servers": {
       // myfs serves both schemes: localfs:// for ./workspace and
@@ -11,7 +11,7 @@
         "type": "local",
         "command": [
           "node",
-          "../ts-fs-ext/reference/localfs/dist/cli.js",
+          "../mcp-ext-fs/reference/localfs/dist/cli.js",
           "./workspace",
           "--read-only"
         ],
