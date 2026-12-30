@@ -1,0 +1,1397 @@
+{
+  "info": {
+    "id": "ses_d3748db50ffet0Jleif3bUlTgU",
+    "projectID": "48bdf8e0ed59655411409f0758f50bf665fee98b",
+    "agent": "build",
+    "model": {
+      "id": "big-pickle",
+      "providerID": "opencode",
+      "variant": "default"
+    },
+    "cost": 0,
+    "tokens": {
+      "input": 24461,
+      "output": 2771,
+      "reasoning": 1624,
+      "cache": {
+        "read": 288000,
+        "write": 0
+      }
+    },
+    "outcome": "succeeded",
+    "time": {
+      "created": 1798663775416,
+      "updated": 1798664086318,
+      "busy": 1798664079596,
+      "idle": 1798664086323,
+      "viewed": 1798664086323
+    },
+    "title": "SFTP MCP server availability",
+    "location": {
+      "directory": "/app/examples/sftp"
+    }
+  },
+  "messages": [
+    {
+      "id": "msg_2c8b724b2001fSZDtWMO08zFSH",
+      "time": {
+        "created": 1798663775500
+      },
+      "text": "do you see the sftp mcp server? ",
+      "files": [],
+      "agents": [],
+      "type": "user"
+    },
+    {
+      "id": "msg_2c8b725280018PQzIxyeoYJWD1",
+      "time": {
+        "created": 1798663775534,
+        "firstToken": 1798663778330,
+        "streamed": 1798663780899,
+        "completed": 1798663780991
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "**Checking SFTP MCP server**\n\nThe user is asking if I can see the SFTP MCP server. I need to check what tools or namespaces are available for MCP servers. I noticed that the `opencode` namespace mentions \"reading MCP resources\" and \"MCP servers,\" but the question is more specific about the SFTP MCP server. I should also look at the environment and available tools to see if I can search for SFTP-related tools or check MCP resources.\n\n**Exploring available tools**\n\nAlright, let's start by exploring. I can check out `tools.opencode` since it seems relevant. The runtime mentions \"Other tools...\" and lists `tools.classify`. It also talks about namespaces, and the `opencode` namespace has some tools, but it says \"(more: search).\" Maybe I should search for \"sftp\" and \"mcp\" to see what comes up. I can also use the `execute` tool to run code, so I'll try a couple of searches in parallel to cover all my bases.",
+          "native": {
+            "reasoningField": "reasoning_content",
+            "reasoningDetails": [
+              {
+                "type": "reasoning.encrypted",
+                "data": "o2d2ZXJzaW9uAW5lbmNyeXB0ZWRfZGVrc4GjZmtla19pZHhANGFmZWQyNWRhNWM2Yjc1NDQ1NDVkMDAzYjdhODQzZTEyZmU3ZWU2MTEwZTI4ZWU4MWU0ZTA2NjI3YWVkZjVjMm1lbmNyeXB0ZWRfZGVrWQEAHv1hjYifnUV1wvRijKoUd4ulvPqYGAXWTMKfzPQsq37qXCZEO-lUVqMJv8pmTbrV5sn4n7qAbLQPeTuQsircZQRymnzT7e1XHACIJIrR17G5CVqXg8FLSi7UBTcdlRvw02haP1wVtb5N7E3dfRg3YkLEiH2PJ7flhblVBnHJken3I_dVI3gUlOVJCwAHnNrcJVqFhuJ0ubhKIpvMom84D3Fm2unMrIgRvBVTlEk8M0xhcJv9utbh_BaBWB9tOCrUTY1YMESHEEtFz5hnS9CPg0-nBy6OrUSaLWRWAKAM29mLee5B3dg3dMaIe1t6atTrarfJcnqGw1-bLbzHXX2ExmN0YWdYIOMCXBI7qkPSNK35trRl3PVsJSb1y8v7CikLC_7HeneNcWVuY3J5cHRlZF9jb250ZW50WQT4Z0FBQUFBQnJOVzVrcE9fdWdtdy15aVZYM0hKYk9wbXhZZzNNOVhZSFJma0JPVi1aZ2I0RzcwTk9VZXFNOWZBM0t4c09DOHJKRXE0clUtd3owMVZyNWx6Ul8zcFVZVmZxOGtpRlFpVW52R0I3dnBFMU5TV2M0QmtvOUx5UHI2alQxdThNM2JUTXp2eXIwR1J4ZU1qTFo0bmdENkoxMG5SSkRxcjFtYzdwaERmSGZiU3FEWXVlZnlRU1JEaG91dVFqV0RpYWhIX0d3Z1dyMjdzRlNpZGFnQUVJVGxNZGJaMC0xUEtpUzdwR3B6S3owbjctcVAtaXliTjU1UlNUOXdVeVlRZDk0S2VlYmpjTmxaT2xObFBaUG9lRUkya19VRWJfRTFNaWgtcHZ6azRwblZtQXZqcG9YbExZVnBpNVZRTDlTdTg5NnJRd01WVHJXNVJRanBVMTN0alZlS1RNWDJzazBhVmRZWXlpOWszSGhNVXl0TlVCeVRmanRoajRPTmV5bXp3bE5WY2F1Ulg5a0JXNWJwWGJZRGtDc2l4S1ZtUXhsUU51bFVVbF9rRXhwcGtqYWlCWnBxTE4wZEo4N1FicDZSUlducEQxYmVrWnNETnhJY0ZWSWhQZVFDWUc5LXVURXRKVFFTcUJTLVFWVDhRZlRqRVpheWRqNjR5bnFwOE5sS0V6aElPaEttbjh6eUoxbVUxYlJvNHQ1ekJWMDZOMDF0UVBKcFV3WE92VWkyWkdHR0hpUjBkTF9uY3NTaGhzYk4xTE1rUXY4R2t3R3kwTDBIRU83LUtZUGpCcXZrbnRfSEtxQzdRcElib1kyc3cwSmlkRHVxdVJKc2lQXzVEdGNKNmhQMFd4ZEVRVnpJRHVyZmVPbHA4LXhKMWExYWdGZTl5Mkk4a2I5cTVNSlBRX0ZLX1lDeDh1Mzl6d1RjdnFnOWQydjM4clBoQ0hwR1lzWEw1SEp5YzZQNk5zeVBXZDMwSExrQXotbHIyb2docE41N2ZILWh3N2pBc2ItcFVnTlRUX0dKU3lDZHdIWU5rQ2otR2FOa2h0dkNCcHlzN0x2aDlRcVl4NGNETmNfakFWX1RjODZsN0RGWklpZjVVaVhCcEx1Nm1GaWJId2JidmdodWtXUXFrUmJERE1xa2ktd2dvNGRjUXlOQWJEYjFSWWxyT3FEUkY4ZTZSVFNfSl9JRk1ZTWVWTGhqSUZFSzNrQ29pTjZSc1M5YXVzT09fcEJ3UTBMSG1zMnZCN0xJcS1ZOXJmcnM1cTFMeGsxQ21GdFA4TG1Rd2hYNXlqMEVFWGdpSC1taEQ3RVVUYmxrb2ExOVhoNDlILVlxOGl5d1Nvenk3MXN3WDRoaTczRUVMMWF0bUllQzBiRlk0UlhMNTZzeTVYQ3ZCRGFfN3ZlVUJ2Ujd2OXVacVd6Sjcwd3ZERFE0YjlmYjlSa040TGxfb2JDeWxMQzBJcFREcC1IalFZdkJ5d00zVURnX0lsYjljcUMwVHpteUlsU0hyWWR2ZGM5MUN4WlJiX1JXbGpFaDN0WVF4cGNPSThKYzJubjdYcXUwTGJ1WXdIUlpQc2hPaERsQ1hVaXJ2aGlWTHh5X3hHRXRLZjV2cEhsNkR2V1VmaWRsaUVPT0lWRHNxeWNpellIVHYyR3A5Q0FZN2JoUVZVdl9TYnpvYzROajVteUZKQkN4NjZ2dVk9",
+                "format": "nested-reasoning-summary"
+              }
+            ]
+          },
+          "time": {
+            "created": 1798663778332,
+            "completed": 1798663780889
+          }
+        },
+        {
+          "type": "tool",
+          "id": "4b1f922c-1719-4e86-b37e-4f914edaa20a",
+          "name": "execute",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "code": "await tools.search({ query: \"sftp\" })"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "{\"items\":[{\"path\":\"tools.opencode.create_mcp_resource\",\"description\":\"Create a new MCP resource with text or base64 blob contents. Fails when a resource already exists at the URI; update it instead. Works only on servers that declare the resource operations extension. Server-defined `arguments` are passed through, e.g. SFTP password/privateKey when creating a mount.\",\"signature\":\"tools.opencode.create_mcp_resource({\\n  /** MCP server name as configured. */\\n  server: string,\\n  /** Resource URI, usually one returned by list_mcp_resources or read_mcp_directory. */\\n  uri: string,\\n  /** Either { text, mimeType? } or { blob, mimeType? }; blob is base64. */\\n  contents: {\\n      text: string,\\n      mimeType?: string,\\n    } | {\\n      blob: string,\\n      mimeType?: string,\\n    },\\n  /**\\n   * Server-defined create arguments, such as SFTP connection options (password, privateKey, passphrase, agent, readyTimeout) for a mount at sftp://user@host/.\\n   */\\n  arguments?: {},\\n}): Promise<{\\n  resource: {\\n    uri: string,\\n    name: string,\\n    title?: string,\\n    description?: string,\\n    mimeType?: string,\\n    size?: number,\\n    annotations?: {},\\n    _meta?: {},\\n  },\\n  revision: string,\\n  changes: Array<{\\n      uri: string,\\n      effect: \\\"created\\\" | \\\"updated\\\" | \\\"deleted\\\",\\n      previousRevision?: string,\\n      revision?: string,\\n    }>,\\n}>\"}],\"remaining\":0,\"next\":null}"
+              }
+            ],
+            "metadata": {
+              "toolCalls": [
+                {
+                  "tool": "search",
+                  "status": "completed",
+                  "input": {
+                    "query": "sftp"
+                  }
+                }
+              ],
+              "truncated": false
+            }
+          },
+          "time": {
+            "created": 1798663780839,
+            "ran": 1798663780894,
+            "completed": 1798663780980
+          }
+        },
+        {
+          "type": "tool",
+          "id": "65eba9f4-ad64-4d28-9170-ca4b5058cb91",
+          "name": "execute",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "code": "await tools.search({ query: \"mcp\" })"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "{\"items\":[{\"path\":\"tools.opencode.stat_mcp_resource\",\"description\":\"Read one MCP resource's metadata and current revision without fetching its contents. Use this before update_mcp_resource or delete_mcp_resource; both require the returned revision. Works only on servers that declare the resource operations extension.\",\"signature\":\"tools.opencode.stat_mcp_resource({\\n  /** MCP server name as configured. */\\n  server: string,\\n  /** Resource URI, usually one returned by list_mcp_resources or read_mcp_directory. */\\n  uri: string,\\n}): Promise<{\\n  resource: {\\n    uri: string,\\n    name: string,\\n    title?: string,\\n    description?: string,\\n    mimeType?: string,\\n    size?: number,\\n    annotations?: {},\\n    _meta?: {},\\n  },\\n  revision: string,\\n  ttlMs?: number,\\n  cacheScope?: \\\"public\\\" | \\\"private\\\",\\n}>\"},{\"path\":\"tools.opencode.delete_mcp_resource\",\"description\":\"Delete an MCP resource. Requires ifMatch, the revision from stat_mcp_resource or the previous write. Works only on servers that declare the resource operations extension.\",\"signature\":\"tools.opencode.delete_mcp_resource({\\n  /** MCP server name as configured. */\\n  server: string,\\n  /** Resource URI, usually one returned by list_mcp_resources or read_mcp_directory. */\\n  uri: string,\\n  /**\\n   * The revision returned by stat_mcp_resource, create_mcp_resource or a previous update. The server refuses the call when it no longer matches.\\n   */\\n  ifMatch: string,\\n}): Promise<{\\n  changes: Array<{\\n      uri: string,\\n      effect: \\\"created\\\" | \\\"updated\\\" | \\\"deleted\\\",\\n      previousRevision?: string,\\n      revision?: string,\\n    }>,\\n}>\"},{\"path\":\"tools.opencode.list_mcp_events\",\"description\":\"List the events an MCP server sends. Use one as an automation's event trigger.\",\"signature\":\"tools.opencode.list_mcp_events({\\n  /** MCP server name as configured */\\n  server: string,\\n}): Promise<{\\n  events: Array<{\\n      server: string,\\n      event: string,\\n      title?: string | null,\\n      description?: string | null,\\n      /** JSON Schema of the trigger's args */\\n      args?: {} | null,\\n      /** JSON Schema of the data each event carries */\\n      data?: {} | null,\\n    }>,\\n}>\"},{\"path\":\"tools.opencode.update_mcp_resource\",\"description\":\"Replace an MCP resource's contents. Requires ifMatch, the revision from stat_mcp_resource or the previous write; on revisionMismatch, stat again and retry with the new revision. Works only on servers that declare the resource operations extension.\",\"signature\":\"tools.opencode.update_mcp_resource({\\n  /** MCP server name as configured. */\\n  server: string,\\n  /** Resource URI, usually one returned by list_mcp_resources or read_mcp_directory. */\\n  uri: string,\\n  /** Either { text, mimeType? } or { blob, mimeType? }; blob is base64. */\\n  contents: {\\n      text: string,\\n      mimeType?: string,\\n    } | {\\n      blob: string,\\n      mimeType?: string,\\n    },\\n  /**\\n   * The revision returned by stat_mcp_resource, create_mcp_resource or a previous update. The server refuses the call when it no longer matches.\\n   */\\n  ifMatch: string,\\n}): Promise<{\\n  resource: {\\n    uri: string,\\n    name: string,\\n    title?: string,\\n    description?: string,\\n    mimeType?: string,\\n    size?: number,\\n    annotations?: {},\\n    _meta?: {},\\n  },\\n  revision: string,\\n  changes: Array<{\\n      uri: string,\\n      effect: \\\"created\\\" | \\\"updated\\\" | \\\"deleted\\\",\\n      previousRevision?: string,\\n      revision?: string,\\n    }>,\\n}>\"},{\"path\":\"tools.opencode.read_mcp_directory\",\"description\":\"List every direct child of an MCP directory resource, following pagination. Use this instead of list_mcp_resources when a resource is a directory (mime type inode/directory) and you need its entries. Works only on servers that declare the resource operations extension with directoryRead.\",\"signature\":\"tools.opencode.read_mcp_directory({\\n  /** MCP server name as configured. */\\n  server: string,\\n  /** Resource URI, usually one returned by list_mcp_resources or read_mcp_directory. */\\n  uri: string,\\n}): Promise<{\\n  resources: Array<{\\n      uri: string,\\n      name: string,\\n      title?: string,\\n      description?: string,\\n      mimeType?: string,\\n      size?: number,\\n      annotations?: {},\\n      _meta?: {},\\n    }>,\\n}>\"},{\"path\":\"tools.opencode.list_mcp_resources\",\"description\":\"List documents, records, and other data exposed by MCP servers. Use this when the user refers to something that is not a local file, such as a URI with a custom scheme, then load a match with read_mcp_resource. Each entry names the server to read it from. Templates are resources addressed by a parameter such as a record ID; fill in the uriTemplate placeholders before reading.\",\"signature\":\"tools.opencode.list_mcp_resources({\\n  /** MCP server name as configured. Omit to list every server. */\\n  server?: string,\\n}): Promise<{\\n  resources: Array<{\\n      server: string,\\n      name: string,\\n      uri: string,\\n      description?: string,\\n      mimeType?: string,\\n    }>,\\n  templates: Array<{\\n      server: string,\\n      name: string,\\n      uriTemplate: string,\\n      description?: string,\\n      mimeType?: string,\\n    }>,\\n}>\"},{\"path\":\"tools.opencode.read_mcp_resource\",\"description\":\"Read one MCP resource by server and URI. Not for local files. Always return the full contents rather than slicing or filtering them; oversized output is truncated automatically and the full content is saved to a file you can read. Images and PDFs are shown to you directly.\",\"signature\":\"tools.opencode.read_mcp_resource({\\n  /** The server field of the discovered resource. */\\n  server: string,\\n  /** Exact resource URI from discovery, an expanded uriTemplate, or the user. */\\n  uri: string,\\n}): Promise<{\\n  server: string,\\n  uri: string,\\n  contents: Array<{\\n        type: \\\"text\\\",\\n        uri: string,\\n        text: string,\\n        mimeType?: string,\\n        _meta?: {},\\n      } | {\\n        type: \\\"blob\\\",\\n        uri: string,\\n        blob: string,\\n        mimeType?: string,\\n        _meta?: {},\\n      }>,\\n}>\"},{\"path\":\"tools.opencode.create_mcp_resource\",\"description\":\"Create a new MCP resource with text or base64 blob contents. Fails when a resource already exists at the URI; update it instead. Works only on servers that declare the resource operations extension. Server-defined `arguments` are passed through, e.g. SFTP password/privateKey when creating a mount.\",\"signature\":\"tools.opencode.create_mcp_resource({\\n  /** MCP server name as configured. */\\n  server: string,\\n  /** Resource URI, usually one returned by list_mcp_resources or read_mcp_directory. */\\n  uri: string,\\n  /** Either { text, mimeType? } or { blob, mimeType? }; blob is base64. */\\n  contents: {\\n      text: string,\\n      mimeType?: string,\\n    } | {\\n      blob: string,\\n      mimeType?: string,\\n    },\\n  /**\\n   * Server-defined create arguments, such as SFTP connection options (password, privateKey, passphrase, agent, readyTimeout) for a mount at sftp://user@host/.\\n   */\\n  arguments?: {},\\n}): Promise<{\\n  resource: {\\n    uri: string,\\n    name: string,\\n    title?: string,\\n    description?: string,\\n    mimeType?: string,\\n    size?: number,\\n    annotations?: {},\\n    _meta?: {},\\n  },\\n  revision: string,\\n  changes: Array<{\\n      uri: string,\\n      effect: \\\"created\\\" | \\\"updated\\\" | \\\"deleted\\\",\\n      previousRevision?: string,\\n      revision?: string,\\n    }>,\\n}>\"},{\"path\":\"tools.automation.create\",\"description\":\"Create an automation that runs a prompt, a Code Mode script, or a shell command once at a set time, on an interval, on a cron, or when an MCP server sends an event.\",\"signature\":\"tools.automation.create({\\n  /** A short label shown in lists. @minLength 1 */\\n  name: string,\\n  /**\\n   * When it runs: { type: \\\"at\\\", at: \\\"in 20 minutes\\\" | \\\"2026-10-27T09:00\\\" }, { type: \\\"every\\\", every: \\\"1 hour\\\" } or { type: \\\"cron\\\", cron: \\\"0 9 * * 1-5\\\" }, each with an optional tz. Or { type: \\\"event\\\", server, event, args? } for an event from a connected MCP server.\\n   */\\n  trigger: {\\n      type: \\\"at\\\",\\n      /** An instant with an offset, a wall-clock time in tz such as \\\"2026-10-27T09:00\\\", or \\\"in 10 minutes\\\". */\\n      at: string,\\n      /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n      tz?: string,\\n    } | {\\n      type: \\\"every\\\",\\n      /** A duration such as \\\"90 seconds\\\", \\\"5 minutes\\\" or \\\"2 hours\\\". */\\n      every: string,\\n      /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n      tz?: string,\\n    } | {\\n      type: \\\"cron\\\",\\n      cron: string,\\n      /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n      tz?: string,\\n    } | {\\n      type: \\\"event\\\",\\n      /** @minLength 1 */\\n      server: string,\\n      /** @minLength 1 */\\n      event: string,\\n      args?: {},\\n    },\\n  /**\\n   * What it does: { type: \\\"prompt\\\", prompt, to? } sends a prompt; { type: \\\"code\\\", code, args? } runs Code Mode; { type: \\\"shell\\\", command } runs a fixed shell command.\\n   */\\n  action: {\\n      type: \\\"prompt\\\",\\n      /**\\n       * The message the target Session receives, with enough context to act on it without this conversation.\\n       * @minLength 1\\n       */\\n      prompt: string,\\n      /**\\n       * Where the prompt goes: { session: \\\"ses_...\\\" }, or { subagent: \\\"<agent>\\\", model?: \\\"providerID/modelID\\\" | \\\"providerID/modelID#variant\\\" } to start a new child of the creating Session each run (model overrides the agent's and creating Session's). Defaults to the creating Session.\\n       */\\n      to?: {\\n          /** @pattern ^ses */\\n          session: string,\\n          subagent?: unknown,\\n          model?: unknown,\\n        } | {\\n          subagent: string,\\n          session?: unknown,\\n          /**\\n           * A model written \\\"providerID/modelID\\\", or \\\"providerID/modelID#variant\\\" to include a variant.\\n           * @pattern ^[^/#]+\\\\/[^#]+(?:#[^#]+)?$\\n           */\\n          model?: string,\\n        },\\n    } | {\\n      type: \\\"code\\\",\\n      /**\\n       * Code Mode JavaScript run on each trigger with no model (32 KB output cap). Call tools statically as tools.<ns>.<tool>(...) or tools[\\\"ns-name\\\"].tool(...); each is authorized once at creation to run unattended. A shell command still running at its timeout is stopped and the call throws; it never moves to the background. Receives input = { state, now, runs, args } (also globals): state starts null, now is epoch ms, runs counts earlier runs. Event triggers also receive input.event = { id, timestamp, data }; data follows the event type's payloadSchema. Return nothing, or { state?, done?, send? }. JSON state is kept for the next run; done: true stops. lastOutput shows the delivery target and any logs. Return at most one send per run. { send: { prompt } } steers the creating session; { send: { prompt, to: { subagent, model? } } } starts a permitted child that does not report back, where model \\\"providerID/modelID\\\" (or \\\"providerID/modelID#variant\\\") picks the child's model. No session IDs. Omit send to stay quiet. A rejected send commits neither state nor done. Example code string: if (runs < 2) return; return { done: true, send: { prompt: \\\"Three checks elapsed. Review the build.\\\" } }\\n       * @minLength 1\\n       */\\n      code: string,\\n      /** JSON passed to every run as input.args. */\\n      args?: unknown,\\n    } | {\\n      type: \\\"shell\\\",\\n      /** The fixed shell command to run on each trigger without a model. @minLength 1 */\\n      command: string,\\n    },\\n  /** When it stops for good: an instant, a wall-clock time in tz, or \\\"in 8 hours\\\". */\\n  expires?: string,\\n  /** Max run duration for code and shell only, like \\\"10 minutes\\\" (no limit if unset). */\\n  timeout?: string,\\n  /** Initial JSON state (`input.state` for code actions). Defaults to `null`. */\\n  state?: unknown,\\n}): Promise<{\\n  /** @pattern ^aut_ */\\n  id: string,\\n  name: string,\\n  /** @pattern ^ses */\\n  sessionID?: string,\\n  trigger: {\\n      type: \\\"at\\\",\\n      /** An instant with an offset, a wall-clock time in tz such as \\\"2026-10-27T09:00\\\", or \\\"in 10 minutes\\\". */\\n      at: string,\\n      /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n      tz?: string,\\n    } | {\\n      type: \\\"every\\\",\\n      /** A duration such as \\\"90 seconds\\\", \\\"5 minutes\\\" or \\\"2 hours\\\". */\\n      every: string,\\n      /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n      tz?: string,\\n    } | {\\n      type: \\\"cron\\\",\\n      cron: string,\\n      /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n      tz?: string,\\n    } | {\\n      type: \\\"event\\\",\\n      /** @minLength 1 */\\n      server: string,\\n      /** @minLength 1 */\\n      event: string,\\n      args?: {},\\n    },\\n  tz: string,\\n  status: \\\"active\\\" | \\\"paused\\\" | \\\"done\\\",\\n  nextDueAt?: string,\\n  expires?: string,\\n  timeout?: string,\\n  runCount: number,\\n  lastRunAt?: string,\\n  lastOutcome?: \\\"fired\\\" | \\\"late\\\" | \\\"skipped\\\" | \\\"disabled\\\" | \\\"failed\\\" | \\\"expired\\\",\\n  action: {\\n      type: \\\"prompt\\\",\\n      prompt: string,\\n      to: {\\n          /** @pattern ^ses */\\n          session: string,\\n          subagent?: unknown,\\n          model?: unknown,\\n        } | {\\n          subagent: string,\\n          session?: unknown,\\n          /**\\n           * A model written \\\"providerID/modelID\\\", or \\\"providerID/modelID#variant\\\" to include a variant.\\n           * @pattern ^[^/#]+\\\\/[^#]+(?:#[^#]+)?$\\n           */\\n          model?: string,\\n        },\\n    } | {\\n      type: \\\"code\\\",\\n      code: string,\\n      args?: unknown,\\n    } | {\\n      type: \\\"shell\\\",\\n      /** @minLength 1 */\\n      command: string,\\n    },\\n  lastOutput?: string,\\n  state?: unknown,\\n}>\"},{\"path\":\"tools.opencode.models\",\"description\":\"Search the models available to use. Use this to turn a model name the user mentions into an exact reference for a tool that takes a model. Check your own provider first. Prefer the standard offering unless the user explicitly requests another tier. Use the listed pricing to compare costs when available; missing pricing does not mean free.\",\"signature\":\"tools.opencode.models({\\n  /** Text to search for in model names and IDs. */\\n  query?: string,\\n  /** Provider ID or name to filter by. Try your own provider first. */\\n  provider?: string,\\n  /**\\n   * Which kind of model to list. Defaults to \\\"chat\\\".\\n   * \\\"chat\\\": a language model (LLM). Powers sessions, agents and subagents, and can call tools.\\n   * \\\"image\\\": generates or edits images from a prompt. It can't chat or call tools.\\n   * \\\"video\\\": generates videos from a prompt. It can't chat or call tools.\\n   * \\\"decision\\\": a classifier that answers questions with probabilities, for the classify tool. It can't chat or call tools.\\n   */\\n  type?: \\\"chat\\\" | \\\"image\\\" | \\\"video\\\" | \\\"decision\\\",\\n  /** Include older versions of each model family. By default only the newest version is listed. */\\n  all?: boolean,\\n  /** Maximum number of models to return. Defaults to 20. @integer @minimum 1 @maximum 100 */\\n  limit?: number,\\n  /** Number of models to skip, for paging through results. @integer @minimum 0 */\\n  offset?: number,\\n}): Promise<{\\n  /** Number of matching models across all pages. @integer */\\n  total: number,\\n  /** Offset of the next page, or null on the last page. @integer */\\n  next: number | null,\\n  /** Matching models grouped by provider. Your own provider comes first. */\\n  providers: Array<{\\n      id: string,\\n      name: string,\\n      /** Newest first. */\\n      models: Array<{\\n          /** providerID/modelID */\\n          id: string,\\n          name: string,\\n          /** Release date as a Unix timestamp in milliseconds, or 0 when unknown. */\\n          released: number,\\n          variants: Array<string>,\\n          /** Pricing in USD per million tokens. */\\n          cost: Array<{\\n              tier?: {\\n                type: \\\"context\\\",\\n                /** @integer */\\n                size: number,\\n              },\\n              input: number,\\n              output: number,\\n              cache: {\\n                read: number,\\n                write: number,\\n              },\\n            }>,\\n          status: \\\"alpha\\\" | \\\"beta\\\" | \\\"deprecated\\\" | \\\"active\\\",\\n        }>,\\n    }>,\\n}>\"}],\"remaining\":13,\"next\":{\"offset\":10}}"
+              }
+            ],
+            "metadata": {
+              "toolCalls": [
+                {
+                  "tool": "search",
+                  "status": "completed",
+                  "input": {
+                    "query": "mcp"
+                  }
+                }
+              ],
+              "truncated": false
+            }
+          },
+          "time": {
+            "created": 1798663780842,
+            "ran": 1798663780897,
+            "completed": 1798663780988
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 62,
+        "output": 48,
+        "reasoning": 210,
+        "cache": {
+          "read": 4096,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8b73a8c001JNsAKsO5cufHuv",
+      "time": {
+        "created": 1798663781009,
+        "firstToken": 1798663785396,
+        "streamed": 1798663786063,
+        "completed": 1798663786082
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "Let's list MCP resources and events / check configured servers. Let's call list_mcp_resources first with no server filter, and also see if there's a tool listing MCP servers.",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798663785397,
+            "completed": 1798663786056
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-9e171aa1649701a7",
+          "name": "execute",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "code": "const [res, more] = await Promise.all([\n  tools.opencode[\"list_mcp_resources\"]({}),\n  tools.search({ query: \"list mcp servers\" }),\n]);\nreturn { res, more };"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "{\"res\":{\"resources\":[{\"server\":\"sftp\",\"name\":\"README.md\",\"uri\":\"sftp://\",\"mimeType\":\"text/markdown\"}],\"templates\":[{\"server\":\"sftp\",\"name\":\"filesystems\",\"uriTemplate\":\"sftp://{+path}\"},{\"server\":\"sftp\",\"name\":\"guide\",\"uriTemplate\":\"sftp://\",\"mimeType\":\"text/markdown\"}]},\"more\":{\"items\":[{\"path\":\"tools.automation.list\",\"description\":\"List this project's automations.\",\"signature\":\"tools.automation.list(): Promise<{\\n  /** The current time, in UTC. */\\n  now: string,\\n  automations: Array<{\\n      /** @pattern ^aut_ */\\n      id: string,\\n      name: string,\\n      /** @pattern ^ses */\\n      sessionID?: string,\\n      trigger: {\\n          type: \\\"at\\\",\\n          /** An instant with an offset, a wall-clock time in tz such as \\\"2026-10-27T09:00\\\", or \\\"in 10 minutes\\\". */\\n          at: string,\\n          /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n          tz?: string,\\n        } | {\\n          type: \\\"every\\\",\\n          /** A duration such as \\\"90 seconds\\\", \\\"5 minutes\\\" or \\\"2 hours\\\". */\\n          every: string,\\n          /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n          tz?: string,\\n        } | {\\n          type: \\\"cron\\\",\\n          cron: string,\\n          /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n          tz?: string,\\n        } | {\\n          type: \\\"event\\\",\\n          /** @minLength 1 */\\n          server: string,\\n          /** @minLength 1 */\\n          event: string,\\n          args?: {},\\n        },\\n      tz: string,\\n      status: \\\"active\\\" | \\\"paused\\\" | \\\"done\\\",\\n      nextDueAt?: string,\\n      expires?: string,\\n      timeout?: string,\\n      runCount: number,\\n      lastRunAt?: string,\\n      lastOutcome?: \\\"fired\\\" | \\\"late\\\" | \\\"skipped\\\" | \\\"disabled\\\" | \\\"failed\\\" | \\\"expired\\\",\\n      action: {\\n          type: \\\"prompt\\\",\\n          prompt: string,\\n          to: {\\n              /** @pattern ^ses */\\n              session: string,\\n              subagent?: unknown,\\n              model?: unknown,\\n            } | {\\n              subagent: string,\\n              session?: unknown,\\n              /**\\n               * A model written \\\"providerID/modelID\\\", or \\\"providerID/modelID#variant\\\" to include a variant.\\n               * @pattern ^[^/#]+\\\\/[^#]+(?:#[^#]+)?$\\n               */\\n              model?: string,\\n            },\\n        } | {\\n          type: \\\"code\\\",\\n          code: string,\\n          args?: unknown,\\n        } | {\\n          type: \\\"shell\\\",\\n          /** @minLength 1 */\\n          command: string,\\n        },\\n      lastOutput?: string,\\n      state?: unknown,\\n    }>,\\n}>\"},{\"path\":\"tools.opencode.list_mcp_events\",\"description\":\"List the events an MCP server sends. Use one as an automation's event trigger.\",\"signature\":\"tools.opencode.list_mcp_events({\\n  /** MCP server name as configured */\\n  server: string,\\n}): Promise<{\\n  events: Array<{\\n      server: string,\\n      event: string,\\n      title?: string | null,\\n      description?: string | null,\\n      /** JSON Schema of the trigger's args */\\n      args?: {} | null,\\n      /** JSON Schema of the data each event carries */\\n      data?: {} | null,\\n    }>,\\n}>\"},{\"path\":\"tools.opencode.list_mcp_resources\",\"description\":\"List documents, records, and other data exposed by MCP servers. Use this when the user refers to something that is not a local file, such as a URI with a custom scheme, then load a match with read_mcp_resource. Each entry names the server to read it from. Templates are resources addressed by a parameter such as a record ID; fill in the uriTemplate placeholders before reading.\",\"signature\":\"tools.opencode.list_mcp_resources({\\n  /** MCP server name as configured. Omit to list every server. */\\n  server?: string,\\n}): Promise<{\\n  resources: Array<{\\n      server: string,\\n      name: string,\\n      uri: string,\\n      description?: string,\\n      mimeType?: string,\\n    }>,\\n  templates: Array<{\\n      server: string,\\n      name: string,\\n      uriTemplate: string,\\n      description?: string,\\n      mimeType?: string,\\n    }>,\\n}>\"},{\"path\":\"tools.opencode.worktree_list\",\"description\":\"List a repository's worktrees.\",\"signature\":\"tools.opencode.worktree_list(): Promise<{\\n  worktrees: Array<{\\n      directory: string,\\n      strategy?: string,\\n    }>,\\n}>\"},{\"path\":\"tools.opencode.read_mcp_directory\",\"description\":\"List every direct child of an MCP directory resource, following pagination. Use this instead of list_mcp_resources when a resource is a directory (mime type inode/directory) and you need its entries. Works only on servers that declare the resource operations extension with directoryRead.\",\"signature\":\"tools.opencode.read_mcp_directory({\\n  /** MCP server name as configured. */\\n  server: string,\\n  /** Resource URI, usually one returned by list_mcp_resources or read_mcp_directory. */\\n  uri: string,\\n}): Promise<{\\n  resources: Array<{\\n      uri: string,\\n      name: string,\\n      title?: string,\\n      description?: string,\\n      mimeType?: string,\\n      size?: number,\\n      annotations?: {},\\n      _meta?: {},\\n    }>,\\n}>\"},{\"path\":\"tools.opencode.models\",\"description\":\"Search the models available to use. Use this to turn a model name the user mentions into an exact reference for a tool that takes a model. Check your own provider first. Prefer the standard offering unless the user explicitly requests another tier. Use the listed pricing to compare costs when available; missing pricing does not mean free.\",\"signature\":\"tools.opencode.models({\\n  /** Text to search for in model names and IDs. */\\n  query?: string,\\n  /** Provider ID or name to filter by. Try your own provider first. */\\n  provider?: string,\\n  /**\\n   * Which kind of model to list. Defaults to \\\"chat\\\".\\n   * \\\"chat\\\": a language model (LLM). Powers sessions, agents and subagents, and can call tools.\\n   * \\\"image\\\": generates or edits images from a prompt. It can't chat or call tools.\\n   * \\\"video\\\": generates videos from a prompt. It can't chat or call tools.\\n   * \\\"decision\\\": a classifier that answers questions with probabilities, for the classify tool. It can't chat or call tools.\\n   */\\n  type?: \\\"chat\\\" | \\\"image\\\" | \\\"video\\\" | \\\"decision\\\",\\n  /** Include older versions of each model family. By default only the newest version is listed. */\\n  all?: boolean,\\n  /** Maximum number of models to return. Defaults to 20. @integer @minimum 1 @maximum 100 */\\n  limit?: number,\\n  /** Number of models to skip, for paging through results. @integer @minimum 0 */\\n  offset?: number,\\n}): Promise<{\\n  /** Number of matching models across all pages. @integer */\\n  total: number,\\n  /** Offset of the next page, or null on the last page. @integer */\\n  next: number | null,\\n  /** Matching models grouped by provider. Your own provider comes first. */\\n  providers: Array<{\\n      id: string,\\n      name: string,\\n      /** Newest first. */\\n      models: Array<{\\n          /** providerID/modelID */\\n          id: string,\\n          name: string,\\n          /** Release date as a Unix timestamp in milliseconds, or 0 when unknown. */\\n          released: number,\\n          variants: Array<string>,\\n          /** Pricing in USD per million tokens. */\\n          cost: Array<{\\n              tier?: {\\n                type: \\\"context\\\",\\n                /** @integer */\\n                size: number,\\n              },\\n              input: number,\\n              output: number,\\n              cache: {\\n                read: number,\\n                write: number,\\n              },\\n            }>,\\n          status: \\\"alpha\\\" | \\\"beta\\\" | \\\"deprecated\\\" | \\\"active\\\",\\n        }>,\\n    }>,\\n}>\"},{\"path\":\"tools.automation.create\",\"description\":\"Create an automation that runs a prompt, a Code Mode script, or a shell command once at a set time, on an interval, on a cron, or when an MCP server sends an event.\",\"signature\":\"tools.automation.create({\\n  /** A short label shown in lists. @minLength 1 */\\n  name: string,\\n  /**\\n   * When it runs: { type: \\\"at\\\", at: \\\"in 20 minutes\\\" | \\\"2026-10-27T09:00\\\" }, { type: \\\"every\\\", every: \\\"1 hour\\\" } or { type: \\\"cron\\\", cron: \\\"0 9 * * 1-5\\\" }, each with an optional tz. Or { type: \\\"event\\\", server, event, args? } for an event from a connected MCP server.\\n   */\\n  trigger: {\\n      type: \\\"at\\\",\\n      /** An instant with an offset, a wall-clock time in tz such as \\\"2026-10-27T09:00\\\", or \\\"in 10 minutes\\\". */\\n      at: string,\\n      /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n      tz?: string,\\n    } | {\\n      type: \\\"every\\\",\\n      /** A duration such as \\\"90 seconds\\\", \\\"5 minutes\\\" or \\\"2 hours\\\". */\\n      every: string,\\n      /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n      tz?: string,\\n    } | {\\n      type: \\\"cron\\\",\\n      cron: string,\\n      /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n      tz?: string,\\n    } | {\\n      type: \\\"event\\\",\\n      /** @minLength 1 */\\n      server: string,\\n      /** @minLength 1 */\\n      event: string,\\n      args?: {},\\n    },\\n  /**\\n   * What it does: { type: \\\"prompt\\\", prompt, to? } sends a prompt; { type: \\\"code\\\", code, args? } runs Code Mode; { type: \\\"shell\\\", command } runs a fixed shell command.\\n   */\\n  action: {\\n      type: \\\"prompt\\\",\\n      /**\\n       * The message the target Session receives, with enough context to act on it without this conversation.\\n       * @minLength 1\\n       */\\n      prompt: string,\\n      /**\\n       * Where the prompt goes: { session: \\\"ses_...\\\" }, or { subagent: \\\"<agent>\\\", model?: \\\"providerID/modelID\\\" | \\\"providerID/modelID#variant\\\" } to start a new child of the creating Session each run (model overrides the agent's and creating Session's). Defaults to the creating Session.\\n       */\\n      to?: {\\n          /** @pattern ^ses */\\n          session: string,\\n          subagent?: unknown,\\n          model?: unknown,\\n        } | {\\n          subagent: string,\\n          session?: unknown,\\n          /**\\n           * A model written \\\"providerID/modelID\\\", or \\\"providerID/modelID#variant\\\" to include a variant.\\n           * @pattern ^[^/#]+\\\\/[^#]+(?:#[^#]+)?$\\n           */\\n          model?: string,\\n        },\\n    } | {\\n      type: \\\"code\\\",\\n      /**\\n       * Code Mode JavaScript run on each trigger with no model (32 KB output cap). Call tools statically as tools.<ns>.<tool>(...) or tools[\\\"ns-name\\\"].tool(...); each is authorized once at creation to run unattended. A shell command still running at its timeout is stopped and the call throws; it never moves to the background. Receives input = { state, now, runs, args } (also globals): state starts null, now is epoch ms, runs counts earlier runs. Event triggers also receive input.event = { id, timestamp, data }; data follows the event type's payloadSchema. Return nothing, or { state?, done?, send? }. JSON state is kept for the next run; done: true stops. lastOutput shows the delivery target and any logs. Return at most one send per run. { send: { prompt } } steers the creating session; { send: { prompt, to: { subagent, model? } } } starts a permitted child that does not report back, where model \\\"providerID/modelID\\\" (or \\\"providerID/modelID#variant\\\") picks the child's model. No session IDs. Omit send to stay quiet. A rejected send commits neither state nor done. Example code string: if (runs < 2) return; return { done: true, send: { prompt: \\\"Three checks elapsed. Review the build.\\\" } }\\n       * @minLength 1\\n       */\\n      code: string,\\n      /** JSON passed to every run as input.args. */\\n      args?: unknown,\\n    } | {\\n      type: \\\"shell\\\",\\n      /** The fixed shell command to run on each trigger without a model. @minLength 1 */\\n      command: string,\\n    },\\n  /** When it stops for good: an instant, a wall-clock time in tz, or \\\"in 8 hours\\\". */\\n  expires?: string,\\n  /** Max run duration for code and shell only, like \\\"10 minutes\\\" (no limit if unset). */\\n  timeout?: string,\\n  /** Initial JSON state (`input.state` for code actions). Defaults to `null`. */\\n  state?: unknown,\\n}): Promise<{\\n  /** @pattern ^aut_ */\\n  id: string,\\n  name: string,\\n  /** @pattern ^ses */\\n  sessionID?: string,\\n  trigger: {\\n      type: \\\"at\\\",\\n      /** An instant with an offset, a wall-clock time in tz such as \\\"2026-10-27T09:00\\\", or \\\"in 10 minutes\\\". */\\n      at: string,\\n      /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n      tz?: string,\\n    } | {\\n      type: \\\"every\\\",\\n      /** A duration such as \\\"90 seconds\\\", \\\"5 minutes\\\" or \\\"2 hours\\\". */\\n      every: string,\\n      /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n      tz?: string,\\n    } | {\\n      type: \\\"cron\\\",\\n      cron: string,\\n      /** IANA time zone. Defaults to the configured timezone, then the server's local zone. */\\n      tz?: string,\\n    } | {\\n      type: \\\"event\\\",\\n      /** @minLength 1 */\\n      server: string,\\n      /** @minLength 1 */\\n      event: string,\\n      args?: {},\\n    },\\n  tz: string,\\n  status: \\\"active\\\" | \\\"paused\\\" | \\\"done\\\",\\n  nextDueAt?: string,\\n  expires?: string,\\n  timeout?: string,\\n  runCount: number,\\n  lastRunAt?: string,\\n  lastOutcome?: \\\"fired\\\" | \\\"late\\\" | \\\"skipped\\\" | \\\"disabled\\\" | \\\"failed\\\" | \\\"expired\\\",\\n  action: {\\n      type: \\\"prompt\\\",\\n      prompt: string,\\n      to: {\\n          /** @pattern ^ses */\\n          session: string,\\n          subagent?: unknown,\\n          model?: unknown,\\n        } | {\\n          subagent: string,\\n          session?: unknown,\\n          /**\\n           * A model written \\\"providerID/modelID\\\", or \\\"providerID/modelID#variant\\\" to include a variant.\\n           * @pattern ^[^/#]+\\\\/[^#]+(?:#[^#]+)?$\\n           */\\n          model?: string,\\n        },\\n    } | {\\n      type: \\\"code\\\",\\n      code: string,\\n      args?: unknown,\\n    } | {\\n      type: \\\"shell\\\",\\n      /** @minLength 1 */\\n      command: string,\\n    },\\n  lastOutput?: string,\\n  state?: unknown,\\n}>\"},{\"path\":\"tools.opencode.create_mcp_resource\",\"description\":\"Create a new MCP resource with text or base64 blob contents. Fails when a resource already exists at the URI; update it instead. Works only on servers that declare the resource operations extension. Server-defined `arguments` are passed through, e.g. SFTP password/privateKey when creating a mount.\",\"signature\":\"tools.opencode.create_mcp_resource({\\n  /** MCP server name as configured. */\\n  server: string,\\n  /** Resource URI, usually one returned by list_mcp_resources or read_mcp_directory. */\\n  uri: string,\\n  /** Either { text, mimeType? } or { blob, mimeType? }; blob is base64. */\\n  contents: {\\n      text: string,\\n      mimeType?: string,\\n    } | {\\n      blob: string,\\n      mimeType?: string,\\n    },\\n  /**\\n   * Server-defined create arguments, such as SFTP connection options (password, privateKey, passphrase, agent, readyTimeout) for a mount at sftp://user@host/.\\n   */\\n  arguments?: {},\\n}): Promise<{\\n  resource: {\\n    uri: string,\\n    name: string,\\n    title?: string,\\n    description?: string,\\n    mimeType?: string,\\n    size?: number,\\n    annotations?: {},\\n    _meta?: {},\\n  },\\n  revision: string,\\n  changes: Array<{\\n      uri: string,\\n      effect: \\\"created\\\" | \\\"updated\\\" | \\\"deleted\\\",\\n      previousRevision?: string,\\n      revision?: string,\\n    }>,\\n}>\"},{\"path\":\"tools.opencode.delete_mcp_resource\",\"description\":\"Delete an MCP resource. Requires ifMatch, the revision from stat_mcp_resource or the previous write. Works only on servers that declare the resource operations extension.\",\"signature\":\"tools.opencode.delete_mcp_resource({\\n  /** MCP server name as configured. */\\n  server: string,\\n  /** Resource URI, usually one returned by list_mcp_resources or read_mcp_directory. */\\n  uri: string,\\n  /**\\n   * The revision returned by stat_mcp_resource, create_mcp_resource or a previous update. The server refuses the call when it no longer matches.\\n   */\\n  ifMatch: string,\\n}): Promise<{\\n  changes: Array<{\\n      uri: string,\\n      effect: \\\"created\\\" | \\\"updated\\\" | \\\"deleted\\\",\\n      previousRevision?: string,\\n      revision?: string,\\n    }>,\\n}>\"},{\"path\":\"tools.opencode.stat_mcp_resource\",\"description\":\"Read one MCP resource's metadata and current revision without fetching its contents. Use this before update_mcp_resource or delete_mcp_resource; both require the returned revision. Works only on servers that declare the resource operations extension.\",\"signature\":\"tools.opencode.stat_mcp_resource({\\n  /** MCP server name as configured. */\\n  server: string,\\n  /** Resource URI, usually one returned by list_mcp_resources or read_mcp_directory. */\\n  uri: string,\\n}): Promise<{\\n  resource: {\\n    uri: string,\\n    name: string,\\n    title?: string,\\n    description?: string,\\n    mimeType?: string,\\n    size?: number,\\n    annotations?: {},\\n    _meta?: {},\\n  },\\n  revision: string,\\n  ttlMs?: number,\\n  cacheScope?: \\\"public\\\" | \\\"private\\\",\\n}>\"}],\"remaining\":13,\"next\":{\"offset\":10}}}"
+              }
+            ],
+            "metadata": {
+              "toolCalls": [
+                {
+                  "tool": "opencode.list_mcp_resources",
+                  "status": "completed"
+                },
+                {
+                  "tool": "search",
+                  "status": "completed",
+                  "input": {
+                    "query": "list mcp servers"
+                  }
+                }
+              ],
+              "truncated": false
+            }
+          },
+          "time": {
+            "created": 1798663785748,
+            "ran": 1798663786060,
+            "completed": 1798663786079
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 10169,
+        "output": 60,
+        "reasoning": 37,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8b74e6f00131wEIRTRg4CdA7",
+      "time": {
+        "created": 1798663786099,
+        "firstToken": 1798663788203,
+        "streamed": 1798663788783,
+        "completed": 1798663788806
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "Yes, there's an `sftp` MCP server. Let's check its resources, events, and README to give a helpful answer.",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798663788205,
+            "completed": 1798663788778
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-843577a9eac52531",
+          "name": "execute",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "code": "const [events, dir, readme] = await Promise.allSettled([\n  tools.opencode[\"list_mcp_events\"]({ server: \"sftp\" }),\n  tools.opencode[\"read_mcp_directory\"]({ server: \"sftp\", uri: \"sftp://\" }),\n  tools.opencode[\"read_mcp_resource\"]({ server: \"sftp\", uri: \"sftp://\" }),\n]);\nreturn { events, dir, readme };"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "{\"events\":{\"status\":\"rejected\",\"reason\":{\"name\":\"Error\",\"message\":\"MCP server \\\"sftp\\\" is not connected or sends no events\"}},\"dir\":{\"status\":\"fulfilled\",\"value\":{\"resources\":[]}},\"readme\":{\"status\":\"fulfilled\",\"value\":{\"server\":\"sftp\",\"uri\":\"sftp://\",\"contents\":[{\"type\":\"text\",\"uri\":\"sftp://\",\"text\":\"# sftp:// resources\\n\\nThis MCP server can serve more than one scheme; the SFTP functionality described here is served under `sftp://`. No SFTP server is reachable until it is mounted, and every `sftp://` URI below a mount names a path on that remote server.\\n\\nThe server exposes runtime-mounted SFTP servers as `sftp://` resources through the Resource operations extension (`resources/stat`, `resources/create`, `resources/update`, `resources/delete`, `resources/directory/read`).\\n\\n## URI grammar\\n\\n```\\nsftp://<user>@<host>[:<port>]/<remote-absolute-path>\\n```\\n\\n- **The authority is the mount.** `sftp://deploy@example.com:2222/` names one mounted server. User, host and port identify it; port 22 is canonicalized away.\\n- **The path is the remote absolute path.** `sftp://deploy@example.com/var/data/a.md` is `/var/data/a.md` on that server. The mount root lists remote `/`.\\n- The username is required. Credentials are never part of a URI.\\n\\n## Mounting a server\\n\\nresources/create on the authority root (`sftp://<user>@<host>[:<port>]/`) mounts that server. The request's `contents` are ignored; `params.arguments` MUST carry one of `password`, `privateKey` or `agent`, plus any optional ssh2 connect options (`passphrase`, `readyTimeout`, ...). The URI supplies host, port and username; credentials never go in the URI.\\n\\n```json\\n{\\n  \\\"method\\\": \\\"resources/create\\\",\\n  \\\"params\\\": {\\n    \\\"uri\\\": \\\"sftp://deploy@example.com:2222/\\\",\\n    \\\"contents\\\": { \\\"text\\\": \\\"\\\" },\\n    \\\"arguments\\\": { \\\"password\\\": \\\"s3cret\\\", \\\"readyTimeout\\\": 20000 }\\n  }\\n}\\n```\\n\\nOn success the mount is a directory resource whose `uri` is the mount root and whose revision is the mount revision.\\n\\n## Navigating a mounted server\\n\\nOnce a server is mounted, the same URIs address its remote tree (examples use `user@example.com`):\\n\\n- `resources/directory/read` on `sftp://user@example.com/` lists remote `/`.\\n- `resources/directory/read` on `sftp://user@example.com/a/` lists remote `/a`.\\n- `resources/stat` and `resources/read` on `sftp://user@example.com/a/b.md` address remote `/a/b.md`.\\n- `resources/create` on a non-root path creates that remote file; the parent directory must already exist.\\n- `resources/update` and `resources/delete` require `ifMatch` equal to the revision from `resources/stat` (or from the write that produced it).\\n- Directories are read-only: they cannot be created, updated or deleted.\\n\\n## Files, revisions and directories\\n\\n- `resources/stat` returns the resource and its current revision.\\n- `resources/read` returns file contents and `resources/directory/read` lists a remote directory.\\n- A successful write also mints a fresh revision, so the write is detectable even when remote metadata did not change.\\n\\n## Unmounting\\n\\n`resources/delete` on the mount root (`sftp://<user>@<host>[:<port>]/`) unmounts it. Pass the mount revision from `resources/stat` or from the mount itself as `ifMatch`.\\n\\n## The root guide\\n\\nThis document is the live resource at `sftp://`. `resources/read` of `sftp://` or `sftp:///` returns it fresh on every read, `resources/stat` reports it as `text/markdown`, and `resources/directory/read` of the authority root lists the mounted servers. Re-read it after mounting: the \\\"Mounted servers\\\" section always reflects the current mounts.\\n\\nThis server is read-only: remote-file create, update and delete are refused with notSupported, while mounting and unmounting still work.\\n\\n## Mounted servers\\n\\nNo mounts yet. Create an SFTP mount with `resources/create` at its authority root; `contents` is ignored and `params.arguments` carries the connection credentials:\\n\\n```json\\n{\\n  \\\"method\\\": \\\"resources/create\\\",\\n  \\\"params\\\": {\\n    \\\"uri\\\": \\\"sftp://user@example.com/\\\",\\n    \\\"contents\\\": { \\\"text\\\": \\\"\\\" },\\n    \\\"arguments\\\": { \\\"password\\\": \\\"s3cret\\\" }\\n  }\\n}\\n```\\n\\nRe-read this document after the mount succeeds to see the mount and its navigation examples.\\n\",\"mimeType\":\"text/markdown\"}]}}}"
+              }
+            ],
+            "metadata": {
+              "toolCalls": [
+                {
+                  "tool": "opencode.list_mcp_events",
+                  "status": "error",
+                  "input": {
+                    "server": "sftp"
+                  }
+                },
+                {
+                  "tool": "opencode.read_mcp_directory",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://"
+                  }
+                },
+                {
+                  "tool": "opencode.read_mcp_resource",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://"
+                  }
+                }
+              ],
+              "truncated": false
+            }
+          },
+          "time": {
+            "created": 1798663788393,
+            "ran": 1798663788782,
+            "completed": 1798663788804
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 4956,
+        "output": 113,
+        "reasoning": 28,
+        "cache": {
+          "read": 9984,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8b75912001mRLZqP22PqkhWZ",
+      "time": {
+        "created": 1798663788823,
+        "firstToken": 1798663790642,
+        "streamed": 1798663791939,
+        "completed": 1798663791946
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "We can give a concise answer: yes, server `sftp` is connected as an MCP resource server, exposing `sftp://` resources; no events; no mounts yet; it's read-only for remote files, mounting/unmounting supported. Include what tools are available. Also note working directory /app/examples/sftp maybe has config/credentials; user just asked \"do you see the sftp mcp server?\" — keep it clear and concise, maybe mention no mounts yet and ask if they want to mount/inspect.\n\nLet's quickly check the directory contents of /app/examples/sftp for context? Could be useful but not necessary. Maybe slight context helps: there might be config with host. But the question is simply about seeing the server. Let's check quickly to avoid missing something obvious.",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798663790643,
+            "completed": 1798663791934
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-b94ce86206524d74",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "path": "."
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Read directory ., entries 1-1\n.opencode/"
+              }
+            ],
+            "metadata": {
+              "truncated": false
+            }
+          },
+          "time": {
+            "created": 1798663791883,
+            "ran": 1798663791937,
+            "completed": 1798663791944
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1349,
+        "output": 13,
+        "reasoning": 163,
+        "cache": {
+          "read": 14848,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8b76554001qsIp7v3K7JN5NI",
+      "time": {
+        "created": 1798663791963,
+        "firstToken": 1798663794004,
+        "streamed": 1798663794992,
+        "completed": 1798663794994
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Yes — the `sftp` MCP server is connected and visible.\n\n- It exposes `sftp://` resources via the MCP resource operations extension (`stat`, `create`, `update`, `delete`, `directory/read`), with a live guide at `sftp://`.\n- Currently **no SFTP servers are mounted** (`read_mcp_directory` on `sftp://` returns an empty list).\n- Its guide says remote file create/update/delete are read-only (`notSupported`), while mounting and unmounting work via `resources/create` / `resources/delete` on an authority root like `sftp://user@host/`, with credentials passed in `arguments` (`password`, `privateKey`, or `agent`).\n- It sends no MCP events.\n\nWant me to mount a server, read the guide again after a mount, or explore something specific?"
+        }
+      ],
+      "finish": "stop",
+      "rawFinish": "stop",
+      "cost": 0,
+      "tokens": {
+        "input": 268,
+        "output": 180,
+        "reasoning": 0,
+        "cache": {
+          "read": 16128,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8b77138001IRSAotUsatyHiH",
+      "time": {
+        "created": 1798663795000
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    },
+    {
+      "id": "msg_2c8b7f104001WerserPahCZ7AB",
+      "time": {
+        "created": 1798663827746
+      },
+      "text": "does sftp mcp server expose any tools? ",
+      "files": [],
+      "agents": [],
+      "type": "user"
+    },
+    {
+      "id": "msg_2c8b7f128001kkzbktRfzacAMi",
+      "time": {
+        "created": 1798663827757,
+        "firstToken": 1798663830558,
+        "streamed": 1798663831459,
+        "completed": 1798663831470
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "The user asks whether the sftp MCP server exposes any tools. We need to check the tool catalog for tools from the sftp server. Earlier `tools.search({ query: \"sftp\" })` returned only `tools.opencode.create_mcp_resource` — an opencode namespace tool. Let's do a broader search listing all tools, to confirm no `sftp` namespace or tool exists. Use tools.search with no query / high limit.",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798663830559,
+            "completed": 1798663831455
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-abb19c1380d01f6d",
+          "name": "execute",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "code": "const all = await tools.search({ limit: 100 });\nconst namespaces = await tools.search({ namespace: \"sftp\" });\nreturn { total: all.items.length, remaining: all.remaining, items: all.items.map(i => i.path), namespaces };"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "{\"total\":24,\"remaining\":0,\"items\":[\"tools.automation.create\",\"tools.automation.delete\",\"tools.automation.list\",\"tools.automation.pause\",\"tools.automation.resume\",\"tools.automation.update\",\"tools.classify\",\"tools.opencode.create_mcp_resource\",\"tools.opencode.delete_mcp_resource\",\"tools.opencode.list_mcp_events\",\"tools.opencode.list_mcp_resources\",\"tools.opencode.models\",\"tools.opencode.read_mcp_directory\",\"tools.opencode.read_mcp_resource\",\"tools.opencode.session.create\",\"tools.opencode.session.interrupt\",\"tools.opencode.session.move\",\"tools.opencode.session.prompt\",\"tools.opencode.session.rename\",\"tools.opencode.stat_mcp_resource\",\"tools.opencode.update_mcp_resource\",\"tools.opencode.worktree_create\",\"tools.opencode.worktree_list\",\"tools.opencode.worktree_remove\"],\"namespaces\":{\"items\":[],\"remaining\":0,\"next\":null}}"
+              }
+            ],
+            "metadata": {
+              "toolCalls": [
+                {
+                  "tool": "search",
+                  "status": "completed",
+                  "input": {
+                    "limit": 100
+                  }
+                },
+                {
+                  "tool": "search",
+                  "status": "completed",
+                  "input": {
+                    "namespace": "sftp"
+                  }
+                }
+              ],
+              "truncated": false
+            }
+          },
+          "time": {
+            "created": 1798663831203,
+            "ran": 1798663831458,
+            "completed": 1798663831468
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 211,
+        "output": 65,
+        "reasoning": 91,
+        "cache": {
+          "read": 16384,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8b7ffba001uqytO5BkQ3XGwb",
+      "time": {
+        "created": 1798663831485,
+        "firstToken": 1798663834785,
+        "streamed": 1798663836607,
+        "completed": 1798663836609
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "Confirmed: 24 tools total, all in `automation`, `classify`, and `opencode` namespaces. No `sftp` namespace or tools. The SFTP server exposes MCP resources (and the resource operations extension), not MCP tools, at least not surfaced in this session's tool catalog.\n\nNote that MCP servers can expose tools, but this one appears to expose resources only. Let's answer concisely.",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798663834786,
+            "completed": 1798663836603
+          }
+        },
+        {
+          "type": "text",
+          "text": "No. In this session's tool catalog there are 24 tools total, all under `tools.automation`, `tools.classify`, and `tools.opencode` — none come from the `sftp` server, and there's no `sftp` tool namespace.\n\nThe `sftp` server exposes **MCP resources** only (plus the resource-operations extension), accessed through the generic `tools.opencode.*_mcp_*` tools:\n\n- `list_mcp_resources`, `read_mcp_resource`, `read_mcp_directory`, `stat_mcp_resource`\n- `create_mcp_resource`, `update_mcp_resource`, `delete_mcp_resource` (used for mounting/unmounting SFTP hosts)\n- `list_mcp_events` (returns \"not connected or sends no events\")\n\nSo SFTP operations are driven by resource URIs like `sftp://user@host/path` rather than dedicated MCP tools."
+        }
+      ],
+      "finish": "stop",
+      "rawFinish": "stop",
+      "cost": 0,
+      "tokens": {
+        "input": 570,
+        "output": 194,
+        "reasoning": 88,
+        "cache": {
+          "read": 16384,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8b813c8001g01eKW7J1q0POh",
+      "time": {
+        "created": 1798663836616
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    },
+    {
+      "id": "msg_2c8b971dd001YXxc3Pej4HU32m",
+      "time": {
+        "created": 1798663926270
+      },
+      "text": "i need to create sftp://demo@test.rebex.net/ and it will need in its arguments password: \"password\"",
+      "files": [],
+      "agents": [],
+      "type": "user"
+    },
+    {
+      "id": "msg_2c8b97207001r10b27zR9EMP67",
+      "time": {
+        "created": 1798663926286,
+        "firstToken": 1798663928196,
+        "streamed": 1798663928875,
+        "completed": 1798663930070
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "The user wants to create an SFTP mount at `sftp://demo@test.rebex.net/` with arguments password `\"password\"`. We have `tools.opencode.create_mcp_resource` signature: server, uri, contents ({text} or {blob}), arguments. Let's call it. Note \"contents\" ignored. Let's do it.",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798663928198,
+            "completed": 1798663928870
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-a9b3217bceb1276b",
+          "name": "execute",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "code": "return await tools.opencode.create_mcp_resource({\n  server: \"sftp\",\n  uri: \"sftp://demo@test.rebex.net/\",\n  contents: { text: \"\" },\n  arguments: { password: \"password\" },\n});"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "{\"resource\":{\"uri\":\"sftp://demo@test.rebex.net/\",\"name\":\"demo@test.rebex.net\",\"mimeType\":\"inode/directory\"},\"revision\":\"sha256:ca531164825f988db0c333eb53fa0066dee459ccc0e9b1f971c5da378d7d2b43\",\"changes\":[{\"uri\":\"sftp://demo@test.rebex.net/\",\"effect\":\"created\",\"revision\":\"sha256:ca531164825f988db0c333eb53fa0066dee459ccc0e9b1f971c5da378d7d2b43\"}]}"
+              }
+            ],
+            "metadata": {
+              "toolCalls": [
+                {
+                  "tool": "opencode.create_mcp_resource",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://demo@test.rebex.net/",
+                    "contents": {
+                      "text": ""
+                    },
+                    "arguments": {
+                      "password": "password"
+                    }
+                  }
+                }
+              ],
+              "truncated": false
+            }
+          },
+          "time": {
+            "created": 1798663928652,
+            "ran": 1798663928873,
+            "completed": 1798663930069
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 375,
+        "output": 63,
+        "reasoning": 72,
+        "cache": {
+          "read": 16896,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8b980e30019sHBIBG4S2k0Q0",
+      "time": {
+        "created": 1798663930087,
+        "firstToken": 1798663932527,
+        "streamed": 1798663933106,
+        "completed": 1798663933574
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "Mount created. Let's verify by reading the directory and/or the guide.",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798663932528,
+            "completed": 1798663933101
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-81a030f0d636306e",
+          "name": "execute",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "code": "const [dir, guide] = await Promise.all([\n  tools.opencode[\"read_mcp_directory\"]({ server: \"sftp\", uri: \"sftp://demo@test.rebex.net/\" }),\n  tools.opencode[\"read_mcp_resource\"]({ server: \"sftp\", uri: \"sftp://\" }),\n]);\nreturn { dir, guide: guide.contents[0].text.slice(-1200) };"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "{\"dir\":{\"resources\":[{\"uri\":\"sftp://demo@test.rebex.net/pub\",\"name\":\"pub\",\"mimeType\":\"inode/directory\"},{\"uri\":\"sftp://demo@test.rebex.net/readme.txt\",\"name\":\"readme.txt\",\"mimeType\":\"text/plain\",\"size\":379,\"annotations\":{\"lastModified\":\"2023-09-19T11:12:03.000Z\"},\"_meta\":{\"io.modelcontextprotocol/resource-revision\":\"sha256:76d2ba02d51fe0da082bce4af9edc6679bd58e093fa96921dd3865e81c6fe681\"}},{\"uri\":\"sftp://demo@test.rebex.net/report.md\",\"name\":\"report.md\",\"mimeType\":\"text/markdown\",\"size\":1821,\"annotations\":{\"lastModified\":\"2026-12-30T20:52:09.000Z\"},\"_meta\":{\"io.modelcontextprotocol/resource-revision\":\"sha256:c82d9a91e771cf562b1a16ccac698b579848be68ffe7b3c6ec8e917fe522fb0c\"}}]},\"guide\":\"fresh revision, so the write is detectable even when remote metadata did not change.\\n\\n## Unmounting\\n\\n`resources/delete` on the mount root (`sftp://<user>@<host>[:<port>]/`) unmounts it. Pass the mount revision from `resources/stat` or from the mount itself as `ifMatch`.\\n\\n## The root guide\\n\\nThis document is the live resource at `sftp://`. `resources/read` of `sftp://` or `sftp:///` returns it fresh on every read, `resources/stat` reports it as `text/markdown`, and `resources/directory/read` of the authority root lists the mounted servers. Re-read it after mounting: the \\\"Mounted servers\\\" section always reflects the current mounts.\\n\\nThis server is read-only: remote-file create, update and delete are refused with notSupported, while mounting and unmounting still work.\\n\\n## Mounted servers\\n\\nThese mounts are live in this process; this section is regenerated whenever a mount is created or deleted.\\n\\n- `sftp://demo@test.rebex.net/` — `resources/directory/read` on `sftp://demo@test.rebex.net/` lists remote `/`; `resources/directory/read` on `sftp://demo@test.rebex.net/a/` lists remote `/a`; `resources/stat` and `resources/read` on `sftp://demo@test.rebex.net/a/b.md` address remote `/a/b.md`.\\n\"}"
+              }
+            ],
+            "metadata": {
+              "toolCalls": [
+                {
+                  "tool": "opencode.read_mcp_directory",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://demo@test.rebex.net/"
+                  }
+                },
+                {
+                  "tool": "opencode.read_mcp_resource",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://"
+                  }
+                }
+              ],
+              "truncated": false
+            }
+          },
+          "time": {
+            "created": 1798663932747,
+            "ran": 1798663933105,
+            "completed": 1798663933572
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 406,
+        "output": 105,
+        "reasoning": 15,
+        "cache": {
+          "read": 17152,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8b98e92001tDW2XDT7JCn1P1",
+      "time": {
+        "created": 1798663933590,
+        "firstToken": 1798663936719,
+        "streamed": 1798663937346,
+        "completed": 1798663937348
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Mounted `sftp://demo@test.rebex.net/` with `password: \"password\"`.\n\n- Mount revision: `sha256:ca531164825f988db0c333eb53fa0066dee459ccc0e9b1f971c5da378d7d2b43`\n- Remote `/` contains: `pub/` (directory), `readme.txt`, and `report.md`\n- The root guide now lists `sftp://demo@test.rebex.net/` under \"Mounted servers\"\n\nLet me know if you want to read any of those files or unmount it."
+        }
+      ],
+      "finish": "stop",
+      "rawFinish": "stop",
+      "cost": 0,
+      "tokens": {
+        "input": 854,
+        "output": 131,
+        "reasoning": 0,
+        "cache": {
+          "read": 17408,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8b99d4b001zj5wRAhow25Z70",
+      "time": {
+        "created": 1798663937355
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    },
+    {
+      "id": "msg_2c8ba0ce90013Ykw7gixOHu8iM",
+      "time": {
+        "created": 1798663965957
+      },
+      "text": "can you list the full resource tree now sftp:// ",
+      "files": [],
+      "agents": [],
+      "type": "user"
+    },
+    {
+      "id": "msg_2c8ba0d0d001nxj6inOQVT4NGT",
+      "time": {
+        "created": 1798663965972,
+        "firstToken": 1798663968753,
+        "streamed": 1798663970656,
+        "completed": 1798663972257
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "User wants full resource tree under sftp:// — i.e., traverse the mounted server recursively, plus note root guide. Let's do a recursive traversal via read_mcp_directory. We should be careful about depth / loops. Let's write a JS script in execute that recursively lists directories with a visited set and max depth, plus stat for files maybe to include size. Let's do it.",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798663968754,
+            "completed": 1798663970652
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-8d5ec32473806107",
+          "name": "execute",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "code": "const root = \"sftp://demo@test.rebex.net/\";\nconst visited = new Set();\nconst lines = [\"sftp:// (root guide: README.md)\"];\nasync function walk(uri, indent) {\n  if (visited.has(uri)) { lines.push(indent + \"(cycle)\"); return; }\n  visited.add(uri);\n  const res = await tools.opencode.read_mcp_directory({ server: \"sftp\", uri });\n  for (const r of res.resources) {\n    const isDir = r.mimeType === \"inode/directory\" || r.uri.endsWith(\"/\");\n    lines.push(indent + r.name + (isDir ? \"/\" : \"\") + (r.size !== undefined ? ` (${r.size} bytes)` : \"\"));\n    if (isDir && indent.length < 40) await walk(r.uri, indent + \"  \");\n  }\n}\nawait walk(root, \"  \");\nreturn lines.join(\"\\n\");"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "sftp:// (root guide: README.md)\n  pub/\n    example/\n      KeyGenerator.png (36672 bytes)\n      KeyGeneratorSmall.png (24029 bytes)\n      ResumableTransfer.png (11546 bytes)\n      WinFormClient.png (80000 bytes)\n      WinFormClientSmall.png (17911 bytes)\n      imap-console-client.png (19156 bytes)\n      mail-editor.png (16471 bytes)\n      mail-send-winforms.png (35414 bytes)\n      mime-explorer.png (49011 bytes)\n      pocketftp.png (58024 bytes)\n      pocketftpSmall.png (20197 bytes)\n      pop3-browser.png (20472 bytes)\n      pop3-console-client.png (11205 bytes)\n      readme.txt (379 bytes)\n      winceclient.png (2635 bytes)\n      winceclientSmall.png (6146 bytes)\n  readme.txt (379 bytes)\n  report.md (1821 bytes)"
+              }
+            ],
+            "metadata": {
+              "toolCalls": [
+                {
+                  "tool": "opencode.read_mcp_directory",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://demo@test.rebex.net/"
+                  }
+                },
+                {
+                  "tool": "opencode.read_mcp_directory",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://demo@test.rebex.net/pub"
+                  }
+                },
+                {
+                  "tool": "opencode.read_mcp_directory",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://demo@test.rebex.net/pub/example"
+                  }
+                }
+              ],
+              "truncated": false
+            }
+          },
+          "time": {
+            "created": 1798663969598,
+            "ran": 1798663970655,
+            "completed": 1798663972256
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 238,
+        "output": 216,
+        "reasoning": 79,
+        "cache": {
+          "read": 18176,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8ba25ac001Z7fdGwcUVye3SE",
+      "time": {
+        "created": 1798663972271,
+        "firstToken": 1798663974840,
+        "streamed": 1798663977290,
+        "completed": 1798663977291
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "Wait, `pub/readme.txt`? Actually the output shows pub/example/... and readme.txt at 4 spaces indent -> under pub/example. Let's confirm: lines indent \"  \" for root children, \"    \" for children of pub/example, \"  \" for root-level readme.txt and report.md. Looking at output: \"  pub/\", \"    example/\", \"      KeyGenerator.png\", ..., \"      readme.txt (379 bytes)\" then \"  readme.txt (379 bytes)\", \"  report.md (1821 bytes)\". Yes.\n\nSo `pub/example/` has 16 files, root has `pub/`, `readme.txt`, `report.md`. Let's double-check there's no hidden files or deeper directories — our walk handled all directory mime types, none of the files are directories. Good.\n\nLet's present the tree nicely.",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798663974842,
+            "completed": 1798663977287
+          }
+        },
+        {
+          "type": "text",
+          "text": "Full tree under `sftp://` (root guide + the mounted `sftp://demo@test.rebex.net/`):\n\n```\nsftp://                          (root guide, README.md, text/markdown)\n└── demo@test.rebex.net/         (mount root, remote /)\n    ├── pub/\n    │   └── example/\n    │       ├── KeyGenerator.png (36672 B)\n    │       ├── KeyGeneratorSmall.png (24029 B)\n    │       ├── ResumableTransfer.png (11546 B)\n    │       ├── WinFormClient.png (80000 B)\n    │       ├── WinFormClientSmall.png (17911 B)\n    │       ├── imap-console-client.png (19156 B)\n    │       ├── mail-editor.png (16471 B)\n    │       ├── mail-send-winforms.png (35414 B)\n    │       ├── mime-explorer.png (49011 B)\n    │       ├── pocketftp.png (58024 B)\n    │       ├── pocketftpSmall.png (20197 B)\n    │       ├── pop3-browser.png (20472 B)\n    │       ├── pop3-console-client.png (11205 B)\n    │       ├── readme.txt (379 B)\n    │       ├── winceclient.png (2635 B)\n    │       └── winceclientSmall.png (6146 B)\n    ├── readme.txt (379 B)\n    └── report.md (1821 B)\n```\n\nThat's 19 files across 3 directory levels (plus the live `sftp://` guide). Want me to read `readme.txt` or `report.md`?"
+        }
+      ],
+      "finish": "stop",
+      "rawFinish": "stop",
+      "cost": 0,
+      "tokens": {
+        "input": 735,
+        "output": 344,
+        "reasoning": 179,
+        "cache": {
+          "read": 18176,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8ba3951001x6aA705j3JqfO6",
+      "time": {
+        "created": 1798663977297
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    },
+    {
+      "id": "msg_2c8bb2a7b0019fhf5F568Eakzw",
+      "time": {
+        "created": 1798664039065
+      },
+      "text": "can you read sftp://demo@test.rebex.net/report.md ",
+      "files": [],
+      "agents": [],
+      "type": "user"
+    },
+    {
+      "id": "msg_2c8bb2a9f001SeZS0Y6629Gs6t",
+      "time": {
+        "created": 1798664039077,
+        "firstToken": 1798664040965,
+        "streamed": 1798664041227,
+        "completed": 1798664041692
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "Read the resource via read_mcp_resource, return full contents.",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798664040966,
+            "completed": 1798664041223
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-878ae6caf3cc7d92",
+          "name": "execute",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "code": "return await tools.opencode.read_mcp_resource({ server: \"sftp\", uri: \"sftp://demo@test.rebex.net/report.md\" });"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "{\"server\":\"sftp\",\"uri\":\"sftp://demo@test.rebex.net/report.md\",\"contents\":[{\"type\":\"text\",\"uri\":\"sftp://demo@test.rebex.net/report.md\",\"text\":\"# SSH client report\\r\\n\\r\\nSSH client info:\\r\\n  Address: 71.105.212.199\\r\\n  Port: 59903\\r\\n  Software: ssh2js1.17.0\\r\\n  Session: 8XW5ohWPiU7xBi+yY4/Afw\\r\\n\\r\\nSSH cipher used for this session:\\r\\n  SSH 2.0, curve25519-sha256, ssh-ed25519, aes128-gcm@openssh.com/aes128-gcm@openssh.com\\r\\n\\r\\nSSH client supports the following algorithms:\\r\\n\\nkex_algorithms\\n  curve25519-sha256@libssh.org\\n  curve25519-sha256\\n  ecdh-sha2-nistp256\\n  ecdh-sha2-nistp384\\n  ecdh-sha2-nistp521\\n  diffie-hellman-group-exchange-sha256\\n  diffie-hellman-group14-sha256\\n  diffie-hellman-group15-sha512\\n  diffie-hellman-group16-sha512\\n  diffie-hellman-group17-sha512\\n  diffie-hellman-group18-sha512\\n  ext-info-c\\n  kex-strict-c-v00@openssh.com\\r\\n\\nserver_host_key_algorithms\\n  ssh-ed25519\\n  ecdsa-sha2-nistp256\\n  ecdsa-sha2-nistp384\\n  ecdsa-sha2-nistp521\\n  rsa-sha2-512\\n  rsa-sha2-256\\n  ssh-rsa\\r\\n\\nencryption_algorithms_client_to_server\\n  aes128-gcm@openssh.com\\n  aes256-gcm@openssh.com\\n  aes128-ctr\\n  aes192-ctr\\n  aes256-ctr\\n  chacha20-poly1305@openssh.com\\r\\n\\nencryption_algorithms_server_to_client\\n  aes128-gcm@openssh.com\\n  aes256-gcm@openssh.com\\n  aes128-ctr\\n  aes192-ctr\\n  aes256-ctr\\n  chacha20-poly1305@openssh.com\\r\\n\\nmac_algorithms_client_to_server\\n  hmac-sha2-256-etm@openssh.com\\n  hmac-sha2-512-etm@openssh.com\\n  hmac-sha1-etm@openssh.com\\n  hmac-sha2-256\\n  hmac-sha2-512\\n  hmac-sha1\\r\\n\\nmac_algorithms_server_to_client\\n  hmac-sha2-256-etm@openssh.com\\n  hmac-sha2-512-etm@openssh.com\\n  hmac-sha1-etm@openssh.com\\n  hmac-sha2-256\\n  hmac-sha2-512\\n  hmac-sha1\\r\\n\\ncompression_algorithms_client_to_server\\n  none\\n  zlib@openssh.com\\n  zlib\\r\\n\\ncompression_algorithms_server_to_client\\n  none\\n  zlib@openssh.com\\n  zlib\\r\\n\\r\\n---------------------\\r\\nThis report was generated by test.rebex.net on: 2026-12-30 20:52:09Z.\\r\\nPowered by Rebex File Server: https://www.rebex.net/file-server/\\r\\n\\r\\n\",\"mimeType\":\"text/markdown\"}]}"
+              }
+            ],
+            "metadata": {
+              "toolCalls": [
+                {
+                  "tool": "opencode.read_mcp_resource",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://demo@test.rebex.net/report.md"
+                  }
+                }
+              ],
+              "truncated": false
+            }
+          },
+          "time": {
+            "created": 1798664041096,
+            "ran": 1798664041226,
+            "completed": 1798664041689
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 770,
+        "output": 45,
+        "reasoning": 13,
+        "cache": {
+          "read": 18688,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8bb34e6001K4S3u2X8M4miNb",
+      "time": {
+        "created": 1798664041706,
+        "firstToken": 1798664044633,
+        "streamed": 1798664047428,
+        "completed": 1798664047429
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "Return full contents. Note: instructions say \"Always return the full contents rather than slicing or filtering them\" for read_mcp_resource — that's about tool usage, but good practice to show full text here too. It's 1821 bytes, manageable. Let's output it verbatim (as markdown block to preserve formatting).",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798664044634,
+            "completed": 1798664047425
+          }
+        },
+        {
+          "type": "text",
+          "text": "Here are the full contents of `sftp://demo@test.rebex.net/report.md`:\n\n````markdown\n# SSH client report\n\nSSH client info:\n  Address: 71.105.212.199\n  Port: 59903\n  Software: ssh2js1.17.0\n  Session: 8XW5ohWPiU7xBi+yY4/Afw\n\nSSH cipher used for this session:\n  SSH 2.0, curve25519-sha256, ssh-ed25519, aes128-gcm@openssh.com/aes128-gcm@openssh.com\n\nSSH client supports the following algorithms:\n\nkex_algorithms\n  curve25519-sha256@libssh.org\n  curve25519-sha256\n  ecdh-sha2-nistp256\n  ecdh-sha2-nistp384\n  ecdh-sha2-nistp521\n  diffie-hellman-group-exchange-sha256\n  diffie-hellman-group14-sha256\n  diffie-hellman-group15-sha512\n  diffie-hellman-group16-sha512\n  diffie-hellman-group17-sha512\n  diffie-hellman-group18-sha512\n  ext-info-c\n  kex-strict-c-v00@openssh.com\n\nserver_host_key_algorithms\n  ssh-ed25519\n  ecdsa-sha2-nistp256\n  ecdsa-sha2-nistp384\n  ecdsa-sha2-nistp521\n  rsa-sha2-512\n  rsa-sha2-256\n  ssh-rsa\n\nencryption_algorithms_client_to_server\n  aes128-gcm@openssh.com\n  aes256-gcm@openssh.com\n  aes128-ctr\n  aes192-ctr\n  aes256-ctr\n  chacha20-poly1305@openssh.com\n\nencryption_algorithms_server_to_client\n  aes128-gcm@openssh.com\n  aes256-gcm@openssh.com\n  aes128-ctr\n  aes192-ctr\n  aes256-ctr\n  chacha20-poly1305@openssh.com\n\nmac_algorithms_client_to_server\n  hmac-sha2-256-etm@openssh.com\n  hmac-sha2-512-etm@openssh.com\n  hmac-sha1-etm@openssh.com\n  hmac-sha2-256\n  hmac-sha2-512\n  hmac-sha1\n\nmac_algorithms_server_to_client\n  hmac-sha2-256-etm@openssh.com\n  hmac-sha2-512-etm@openssh.com\n  hmac-sha1-etm@openssh.com\n  hmac-sha2-256\n  hmac-sha2-512\n  hmac-sha1\n\ncompression_algorithms_client_to_server\n  none\n  zlib@openssh.com\n  zlib\n\ncompression_algorithms_server_to_client\n  none\n  zlib@openssh.com\n  zlib\n\n---------------------\nThis report was generated by test.rebex.net on: 2026-12-30 20:52:09Z.\nPowered by Rebex File Server: https://www.rebex.net/file-server/\n````"
+        }
+      ],
+      "finish": "stop",
+      "rawFinish": "stop",
+      "cost": 0,
+      "tokens": {
+        "input": 865,
+        "output": 719,
+        "reasoning": 66,
+        "cache": {
+          "read": 19456,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8bb4b4b001qGcuRM1yq9KLle",
+      "time": {
+        "created": 1798664047435
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    },
+    {
+      "id": "msg_2c8bb9a94001yZ2OXn5HOUEw5Q",
+      "time": {
+        "created": 1798664067758
+      },
+      "text": "can you delete sftp://demo@test.rebex.net/",
+      "files": [],
+      "agents": [],
+      "type": "user"
+    },
+    {
+      "id": "msg_2c8bb9ab4001pVhLe5X56bet2m",
+      "time": {
+        "created": 1798664067769,
+        "firstToken": 1798664069634,
+        "streamed": 1798664070697,
+        "completed": 1798664070831
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "The user asks to delete `sftp://demo@test.rebex.net/`. Per the guide, `resources/delete` on the mount root unmounts it, and requires `ifMatch` equal to the mount revision from `resources/stat` or the mount itself. We already have revision `sha256:ca531164825f988db0c333eb53fa0066dee459ccc0e9b1f971c5da378d7d2b43`, but let's stat first as recommended (and to handle any changed revision). Then delete.",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798664069635,
+            "completed": 1798664070693
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-bd032b37ff221800",
+          "name": "execute",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "code": "const stat = await tools.opencode.stat_mcp_resource({ server: \"sftp\", uri: \"sftp://demo@test.rebex.net/\" });\nconst del = await tools.opencode.delete_mcp_resource({ server: \"sftp\", uri: \"sftp://demo@test.rebex.net/\", ifMatch: stat.revision });\nconst remaining = await tools.opencode.read_mcp_directory({ server: \"sftp\", uri: \"sftp://\" });\nreturn { stat, del, remaining };"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "{\"stat\":{\"resource\":{\"uri\":\"sftp://demo@test.rebex.net/\",\"name\":\"demo@test.rebex.net\",\"mimeType\":\"inode/directory\"},\"revision\":\"sha256:ca531164825f988db0c333eb53fa0066dee459ccc0e9b1f971c5da378d7d2b43\"},\"del\":{\"changes\":[{\"uri\":\"sftp://demo@test.rebex.net/\",\"effect\":\"deleted\",\"previousRevision\":\"sha256:ca531164825f988db0c333eb53fa0066dee459ccc0e9b1f971c5da378d7d2b43\"}]},\"remaining\":{\"resources\":[]}}"
+              }
+            ],
+            "metadata": {
+              "toolCalls": [
+                {
+                  "tool": "opencode.stat_mcp_resource",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://demo@test.rebex.net/"
+                  }
+                },
+                {
+                  "tool": "opencode.delete_mcp_resource",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://demo@test.rebex.net/",
+                    "ifMatch": "sha256:ca531164825f988db0c333eb53fa0066dee459ccc0e9b1f971c5da378d7d2b43"
+                  }
+                },
+                {
+                  "tool": "opencode.read_mcp_directory",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://"
+                  }
+                }
+              ],
+              "truncated": false
+            }
+          },
+          "time": {
+            "created": 1798664070328,
+            "ran": 1798664070696,
+            "completed": 1798664070830
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 903,
+        "output": 120,
+        "reasoning": 119,
+        "cache": {
+          "read": 20224,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8bba6ba001B6UWc8Au3OLETz",
+      "time": {
+        "created": 1798664070845,
+        "firstToken": 1798664072898,
+        "streamed": 1798664073291,
+        "completed": 1798664073292
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Unmounted and deleted `sftp://demo@test.rebex.net/`.\n\n- Used the current mount revision `sha256:ca531164825f988db0c333eb53fa0066dee459ccc0e9b1f971c5da378d7d2b43` as `ifMatch`.\n- `read_mcp_directory` on `sftp://` now returns no mounts. The live guide at `sftp://` is still available."
+        }
+      ],
+      "finish": "stop",
+      "rawFinish": "stop",
+      "cost": 0,
+      "tokens": {
+        "input": 537,
+        "output": 103,
+        "reasoning": 0,
+        "cache": {
+          "read": 20992,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8bbb051001TrRqU6EIX09vJ0",
+      "time": {
+        "created": 1798664073297
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    },
+    {
+      "id": "msg_2c8bbc8d8001WUQBXVFB4znu1W",
+      "time": {
+        "created": 1798664079605
+      },
+      "text": "can you list the full resource tree now sftp:// ",
+      "files": [],
+      "agents": [],
+      "type": "user"
+    },
+    {
+      "id": "msg_2c8bbc8fd001DLV498HI6zTcRe",
+      "time": {
+        "created": 1798664079619,
+        "firstToken": 1798664081538,
+        "streamed": 1798664082441,
+        "completed": 1798664082457
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "Now that the mount is deleted, the full tree under `sftp://` is just the root guide. Let's verify with list_mcp_resources, read_mcp_directory, and read_mcp_resource on sftp:// to be thorough (maybe include the updated guide \"Mounted servers: No mounts yet\").",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798664081539,
+            "completed": 1798664082438
+          }
+        },
+        {
+          "type": "tool",
+          "id": "chatcmpl-tool-aac1f9595f359c72",
+          "name": "execute",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "code": "const [listed, dir, guide] = await Promise.all([\n  tools.opencode[\"list_mcp_resources\"]({ server: \"sftp\" }),\n  tools.opencode[\"read_mcp_directory\"]({ server: \"sftp\", uri: \"sftp://\" }),\n  tools.opencode[\"read_mcp_resource\"]({ server: \"sftp\", uri: \"sftp://\" }),\n]);\nreturn { listed, dir, guideTail: guide.contents[0].text.slice(-500) };"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "{\"listed\":{\"resources\":[{\"server\":\"sftp\",\"name\":\"README.md\",\"uri\":\"sftp://\",\"mimeType\":\"text/markdown\"}],\"templates\":[{\"server\":\"sftp\",\"name\":\"filesystems\",\"uriTemplate\":\"sftp://{+path}\"},{\"server\":\"sftp\",\"name\":\"guide\",\"uriTemplate\":\"sftp://\",\"mimeType\":\"text/markdown\"}]},\"dir\":{\"resources\":[]},\"guideTail\":\"hile mounting and unmounting still work.\\n\\n## Mounted servers\\n\\nNo mounts yet. Create an SFTP mount with `resources/create` at its authority root; `contents` is ignored and `params.arguments` carries the connection credentials:\\n\\n```json\\n{\\n  \\\"method\\\": \\\"resources/create\\\",\\n  \\\"params\\\": {\\n    \\\"uri\\\": \\\"sftp://user@example.com/\\\",\\n    \\\"contents\\\": { \\\"text\\\": \\\"\\\" },\\n    \\\"arguments\\\": { \\\"password\\\": \\\"s3cret\\\" }\\n  }\\n}\\n```\\n\\nRe-read this document after the mount succeeds to see the mount and its navigation examples.\\n\"}"
+              }
+            ],
+            "metadata": {
+              "toolCalls": [
+                {
+                  "tool": "opencode.list_mcp_resources",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp"
+                  }
+                },
+                {
+                  "tool": "opencode.read_mcp_directory",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://"
+                  }
+                },
+                {
+                  "tool": "opencode.read_mcp_resource",
+                  "status": "completed",
+                  "input": {
+                    "server": "sftp",
+                    "uri": "sftp://"
+                  }
+                }
+              ],
+              "truncated": false
+            }
+          },
+          "time": {
+            "created": 1798664082149,
+            "ran": 1798664082440,
+            "completed": 1798664082456
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 148,
+        "output": 118,
+        "reasoning": 63,
+        "cache": {
+          "read": 21504,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8bbd423001KwxOt0O5gwrG3T",
+      "time": {
+        "created": 1798664082471,
+        "firstToken": 1798664085758,
+        "streamed": 1798664086317,
+        "completed": 1798664086318
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "big-pickle",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "With the mount deleted, the full tree under `sftp://` is just the live root guide:\n\n```\nsftp://    README.md (text/markdown)\n```\n\n- `list_mcp_resources` reports 1 resource (`sftp://`, named `README.md`) and 2 URI templates (`sftp://{+path}` for filesystems, `sftp://` for the guide).\n- `read_mcp_directory` on `sftp://` returns no children — \"Mounted servers: No mounts yet.\" in the guide confirms it."
+        }
+      ],
+      "finish": "stop",
+      "rawFinish": "stop",
+      "cost": 0,
+      "tokens": {
+        "input": 582,
+        "output": 118,
+        "reasoning": 0,
+        "cache": {
+          "read": 21504,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2c8bbe333001hNfMTTPJz3LWo9",
+      "time": {
+        "created": 1798664086323
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    }
+  ]
+}
