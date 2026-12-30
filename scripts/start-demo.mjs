@@ -80,7 +80,9 @@ ensurePackages()
 
 const binary = opencodeBinary()
 if (!binary) throw new Error("vendored opencode binary not found")
-const child = spawn(binary, process.argv.slice(3), {
+const forwarded = process.argv.slice(3)
+const args = forwarded.includes("--standalone") || forwarded.includes("--server") ? forwarded : ["--standalone", ...forwarded]
+const child = spawn(binary, args, {
   cwd: exampleDir,
   stdio: "inherit",
   env: process.env

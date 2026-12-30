@@ -1,0 +1,6 @@
+.git
+**/.git
+**/node_modules
+**/dist
+**/.turbo
+**/.pnpm-store

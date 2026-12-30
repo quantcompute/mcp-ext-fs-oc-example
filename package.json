@@ -10,7 +10,9 @@
     "build:opencode": "bun run --cwd vendor/opencode/packages/cli build --single --skip-install --skip-web-ui",
     "start:localfs": "node scripts/start-demo.mjs localfs",
     "start:memory": "node scripts/start-demo.mjs memory",
-    "start:sftp": "node scripts/start-demo.mjs sftp"
+    "start:sftp": "node scripts/start-demo.mjs sftp",
+    "docker:build": "node scripts/docker-demo.mjs --build",
+    "docker:demo": "node scripts/docker-demo.mjs"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
