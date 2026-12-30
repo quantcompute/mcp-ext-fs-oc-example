@@ -27,10 +27,43 @@ Pass OpenCode flags after `--`, for example `pnpm start:localfs --version`.
 
 ## Run inside Docker
 
+One-shot isolated shell:
+
 ```bash
 pnpm run docker:build
 pnpm run docker:demo
 ```
+
+Persistent container (detach and re-enter the same filesystem):
+
+```bash
+pnpm run docker:up
+pnpm run docker:attach
+```
+
+`docker:up` starts the container detached with an idle main process. `docker:attach`
+opens a shell in that same container; exiting the shell does not remove it, so
+`docker:attach` can be run again and files created inside `/app/examples` remain
+until `pnpm run docker:down` removes the container. Use `docker compose stop`
+and `docker compose start` instead of `down` if you want to preserve a stopped
+container.
+
+OpenCode's TUI Markdown export writes `session-<id>.md` into the current
+example directory. Copy exports from the running Compose container to the host
+`logs/` directory while it is still running:
+
+```bash
+pnpm run docker:logs
+```
+
+For the non-Docker demos, collect exports from `examples/` the same way:
+
+```bash
+pnpm run logs
+```
+
+Both commands copy `session-*.md` and `session-*.json` files, preserving each
+example's subdirectory under `logs/`.
 
 The container starts a shell in `/app/examples`, containing only the example
 projects and the built vendored OpenCode wrapper on `PATH`. Launch an example

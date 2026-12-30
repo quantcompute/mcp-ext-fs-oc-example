@@ -13,7 +13,12 @@
     "start:memory": "node scripts/start-demo.mjs memory",
     "start:sftp": "node scripts/start-demo.mjs sftp",
     "docker:build": "node scripts/docker-demo.mjs --build",
-    "docker:demo": "node scripts/docker-demo.mjs"
+    "docker:demo": "node scripts/docker-demo.mjs",
+    "docker:up": "node scripts/docker-compose.mjs up",
+    "docker:attach": "node scripts/docker-compose.mjs attach",
+    "docker:down": "node scripts/docker-compose.mjs down",
+    "logs": "node scripts/collect-logs.mjs",
+    "docker:logs": "node scripts/collect-logs.mjs --docker"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",

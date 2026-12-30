@@ -1,0 +1,19 @@
+services:
+  demo:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: mcp-ext-fs-oc-example:local
+    init: true
+    stdin_open: true
+    tty: true
+    user: node
+    working_dir: /app/examples
+    command: ["-c", "exec sleep infinity"]
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    env_file:
+      - path: .env
+        required: false

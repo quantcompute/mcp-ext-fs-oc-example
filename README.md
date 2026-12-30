@@ -59,5 +59,19 @@ docker run --rm -it --security-opt no-new-privileges --cap-drop ALL \
   --env-file .env mcp-ext-fs-oc-example:local
 ```
 
+For a container that stays alive after you exit a shell and can be revisited in the same filesystem:
+
+```bash
+pnpm run docker:up
+pnpm run docker:attach
+pnpm run docker:down
+```
+
+`docker:attach` runs `docker compose exec demo bash`; exiting it leaves the container running. Files created in
+`/app/examples` survive until `docker:down`. While the container is running, `pnpm run docker:logs` copies OpenCode
+`session-*.md` / `session-*.json` exports from `/app/examples` into host `logs/` using `docker cp`. For the non-Docker
+demos, `pnpm run logs` collects exports from `examples/` into `logs/`. The Compose service carries the same isolation
+flags and optional `.env` support as the one-shot image.
+
 Docker networking stays enabled because the demos need it for model providers and the SFTP demo.
 `pnpm run docker:build` builds the image without starting a shell.
